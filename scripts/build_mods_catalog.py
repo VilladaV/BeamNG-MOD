@@ -60,8 +60,12 @@ SKIP_CAR_ZIPS = {
     "urb_daewon_coachframe.zip",
     "urbinoiv_fixed.zip",
     "xl45_motorhome_v1.2_by_grade8.zip",
+    "eu_heavy_lowloader_modland.zip",
+    "kukirinscooter0_4_modland.zip",
     # Pure patches / addons / engine packs / config packs
     "lot72d_patch.zip",
+    "percheron_v8_motorsport_mrfabou.zip",
+    "percheron_v8_motorsport_mrfabou_modland.zip",
     "renaultloganmk1_addon_hotfix.zip",
     "bugexpansion.zip",
     "megapak_ssrg.zip",
@@ -79,11 +83,15 @@ SKIP_CAR_ZIPS = {
     # Duplicate zip copies
     "lamborghiniaventador_modland.zip",
     "m6f13.zip",
+    "dino_defender_110_v0.8.zip",
+    "volkswagen id.3_modland.zip",
+    "ford fusion 2017.zip",
 }
 
 SKIP_MAP_ZIPS = {
     "gt4_george_v_paris_v1_modland (1).zip",
     "three_passes_v0.9.0_modland.zip",
+    "three_passes_v093_small_modland.zip",
     "huge_desert_ver5.zip",
 }
 
@@ -467,6 +475,28 @@ LORE_AND_EXACT_CAR_MAP = {
     "tpuformulabee.zip": ("Formula Vee", "Formula Bee"),
     "trackfabautobellobuggy.zip": ("Baja Bug", "Trackfab Dune Hopper"),
     "z31.zip": ("Nissan 300ZX", "1980s Ibishu 300BX (Nissan 300ZX Z31)"),
+    # Dec 2026 additions
+    "2021-2024 volkswagen id.3 v1_5_modland.zip": ("Volkswagen ID.3", "Volkswagen ID.3 (2021-2024)"),
+    "2022_volkswagen_saveirobeams_modland.zip": ("Volkswagen Saveiro Robust", "2022 Volkswagen Saveiro"),
+    "59_chevy_apache_v12_by_grade8_modland.zip": ("Chevrolet Task Force", "1959 Chevrolet Apache Fleetside"),
+    "acts_porsche_911_930_v1.0_modland.zip": ("Porsche 911 (930)", "Porsche 911 Turbo (930)"),
+    "c_1_c_1_gr__c__82_modland.zip": ("Porsche 956", "Valencia C-1 (Group C '82)"),
+    "chevrolet_corvette_c5_update_1_5_fixed_modland.zip": ("Chevrolet Corvette (C5)", "Chevrolet Corvette C5"),
+    "dino_defender_110_v1.0.zip": ("Land Rover Defender", "Land Rover Defender 110"),
+    "formula-f1_2004_04060.zip": ("Ferrari F2004", "Formula 1 (2004)"),
+    "gmc_topkick_kodiak_v1.0_by_tonymodz.zip": ("GMC TopKick", "GMC TopKick / Chevrolet Kodiak"),
+    "kartrental_modland.zip": ("Kart racing", "Sodi RT10 Rental Kart"),
+    "lamborghini_aventador_v1.0.zip": ("Lamborghini Aventador", "Lamborghini Aventador"),
+    "lamborghini_murcielago_tonymodz_10_modland.zip": ("Lamborghini Murciélago", "Lamborghini Murciélago"),
+    "lotus emira.zip": ("Lotus Emira", "Lotus Emira"),
+    "manu7_ram_25_modland.zip": ("Ram pickup", "RAM 1500 / 2500 (2024)"),
+    "mclaren w1.zip": ("McLaren W1", "McLaren W1"),
+    "notlow_nb_modland.zip": ("Mazda MX-5 (NB)", "Mazda MX-5 Miata (NB)"),
+    "revueltov1release.zip": ("Lamborghini Revuelto", "Lamborghini Revuelto"),
+    "skoda105-136_modland_modland.zip": ("Škoda 120", "Škoda 105 / 120 / 130 / 136"),
+    "toyota j70 2023 - khwyld_modland.zip": ("Toyota Land Cruiser (J70)", "2023 Toyota Land Cruiser J70"),
+    "toyota_altezza-lexus_is300_lxr_(v2.0).zip": ("Lexus IS (XE10)", "Toyota Altezza / Lexus IS300"),
+    "yukon23_modland.zip": ("GMC Yukon", "2023 GMC Yukon"),
 }
 
 # Real-world maps dictionary: zip_lower -> (display_name, wiki_title, real_location_label)
@@ -508,7 +538,7 @@ REAL_MAPS_MAP = {
     "skeleton_coast.zip": ("Skeleton Coast", "Skeleton Coast", "Costa de los Esqueletos, Namibia"),
     "south_east_sahara__map(offroad)_modland.zip": ("South East Sahara (12.77°N, 17.61°E)", "Sahara", "Desierto del Sahara, Chad"),
     "the_gap.zip": ("The Gap (Southern Appalachia)", "Blue Ridge Mountains", "Apalaches del Sur, EE. UU."),
-    "three_passes_v093_small_modland.zip": ("Three Passes (Grimsel / Furka / Susten)", "Susten Pass", "Alpes Suizos, Suiza"),
+    "three_passes_v094_small_modland.zip": ("Three Passes (Grimsel / Furka / Susten)", "Susten Pass", "Alpes Suizos, Suiza"),
     "tokyo.zip": ("C1 Tokyo Expressway (Shutokō)", "Shuto Expressway", "Tokio, Japón"),
     "twinringbyjosh_modland.zip": ("Twin Ring Motegi", "Mobility Resort Motegi", "Motegi, Tochigi, Japón"),
     "veincalif10.zip": ("California Highway (PCH)", "California State Route 1", "Big Sur / Santa Bárbara, California"),
@@ -537,6 +567,7 @@ REAL_MAPS_MAP = {
     "somerset1_9.zip": ("Somerset, UK", "Somerset", "Somerset, Inglaterra, Reino Unido"),
     "tbd_newport_speedway_rally.zip": ("Newport Speedway", "Newport, Tennessee", "Newport, Tennessee, EE. UU."),
     "nanamagari.zip": ("Nanamagari Touge", "Hakone, Kanagawa", "Nanamagari, Kanagawa, Japón"),
+    "nebo_glorious_modland.zip": ("Mt Nebo - Mt Glorious", "Mount Nebo, Queensland", "Mt Nebo / Mt Glorious, Queensland, Australia"),
 }
 
 # Explicit Wikimedia Commons photo queries for real-world maps whose Wikipedia article
@@ -569,6 +600,7 @@ MAP_COMMONS_PHOTO_QUERIES = {
     "skeleton_coast.zip": "Skeleton Coast Namibia dunes",
     "rydal_039_fix.zip": "Blue Mountains New South Wales valley",
     "rutas2.zip": "Ruta Nacional 40 Argentina Patagonia",
+    "nebo_glorious_modland.zip": "D'Aguilar National Park Queensland",
 }
 
 FICTIONAL_DISPLAY_OVERRIDES = {
@@ -594,6 +626,7 @@ FICTIONAL_DISPLAY_OVERRIDES = {
     "tbd_rallycross_mod.zip": "Track's Rallycross Pack",
     "sierra_summit.zip": "Sierra Summit Raceway",
     "relentless_rally75.zip": "Relentless Rally (30.8km)",
+    "gtc_route5_pod_v1_modland.zip": "Special Stage Route 5 (GT Concept)",
 }
 
 TRUCK_ZIPS = {
@@ -605,6 +638,7 @@ TRUCK_ZIPS = {
     "maz535_tissma_revamp_modland.zip", "mazussrpack1.0.zip", "mtlfiretruck.zip",
     "unicera_truck_kun.zip", "unlimitedfh.zip", "ural_ivannq_0.39.4.zip",
     "western_star_57x_advanced_release_v10_2023_by_autobeam_modland.zip", "zil130ver1.0.zip",
+    "gmc_topkick_kodiak_v1.0_by_tonymodz.zip",
 }
 
 BAD_IMG_WORDS = (
