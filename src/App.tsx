@@ -3,7 +3,8 @@ import { Tag } from 'lucide-react';
 import { CartoonHeader, type GallerySection } from '@/components/CartoonHeader';
 import { CarsMasonryGallery } from '@/components/CarsMasonryGallery';
 import { MapsMasonryGallery } from '@/components/MapsMasonryGallery';
-import { modsCatalog } from '@/data/catalog';
+import { MotosMasonryGallery } from '@/components/MotosMasonryGallery';
+import { modsCatalog, motosCatalog } from '@/data/catalog';
 
 const TuCarroMarketplace = lazy(() =>
   import('@/components/TuCarroMarketplace').then((m) => ({ default: m.TuCarroMarketplace }))
@@ -31,6 +32,19 @@ export default function App() {
     );
   }, [normalizedQuery]);
 
+  const filteredMotos = useMemo(() => {
+    if (!normalizedQuery) return motosCatalog.motos;
+    return motosCatalog.motos.filter(
+      (moto) =>
+        moto.displayName.toLowerCase().includes(normalizedQuery) ||
+        (moto.customTag?.toLowerCase().includes(normalizedQuery) ?? false) ||
+        moto.brand.toLowerCase().includes(normalizedQuery) ||
+        moto.bikeStyle.toLowerCase().includes(normalizedQuery) ||
+        moto.game.toLowerCase().includes(normalizedQuery) ||
+        moto.sourceName.toLowerCase().includes(normalizedQuery)
+    );
+  }, [normalizedQuery]);
+
   const filteredMaps = useMemo(() => {
     if (!normalizedQuery) return modsCatalog.maps;
     return modsCatalog.maps.filter(
@@ -55,6 +69,7 @@ export default function App() {
       >
         <TuCarroMarketplace
           cars={modsCatalog.cars}
+          motos={motosCatalog.motos}
           onClose={() => setIsTuCarroOpen(false)}
         />
       </Suspense>
@@ -67,6 +82,7 @@ export default function App() {
         activeTab={activeTab}
         onTabChange={setActiveTab}
         totalCars={modsCatalog.stats.totalCars}
+        totalMotos={motosCatalog.stats.totalMotos}
         totalMaps={modsCatalog.stats.totalMaps}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
@@ -81,6 +97,16 @@ export default function App() {
           className={`cached-view ${activeTab === 'cars' ? 'is-active' : ''}`}
         >
           <CarsMasonryGallery cars={filteredCars} searchQuery={searchQuery} />
+        </div>
+
+        <div
+          id="panel-motos"
+          role="tabpanel"
+          aria-labelledby="tab-motos"
+          aria-hidden={activeTab !== 'motos'}
+          className={`cached-view ${activeTab === 'motos' ? 'is-active' : ''}`}
+        >
+          <MotosMasonryGallery motos={filteredMotos} searchQuery={searchQuery} />
         </div>
 
         <div

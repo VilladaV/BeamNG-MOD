@@ -1,0 +1,4806 @@
+{
+  "gpb-125-cagiva-mito-94": {
+    "tier": "coleccion",
+    "cc": 125,
+    "bikeStyle": "Deportiva",
+    "yearMin": 1994,
+    "yearMax": 1999,
+    "priceMinCop": 18000000,
+    "priceMaxCop": 32000000,
+    "kmMin": 12000,
+    "kmMax": 45000,
+    "trims": [
+      "Mito 125 Evo",
+      "Mito 125 SP",
+      "Lucky Explorer"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-150-montadinha-de-bh": {
+    "tier": "masivo",
+    "cc": 150,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2009,
+    "yearMax": 2015,
+    "priceMinCop": 5500000,
+    "priceMaxCop": 9500000,
+    "kmMin": 18000,
+    "kmMax": 65000,
+    "trims": [
+      "Titan ESD",
+      "Fan ESDi",
+      "Mix EX"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-1975-yamaha-yz125": {
+    "tier": "coleccion",
+    "cc": 125,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 1975,
+    "yearMax": 1978,
+    "priceMinCop": 14000000,
+    "priceMaxCop": 24000000,
+    "kmMin": 1500,
+    "kmMax": 12000,
+    "trims": [
+      "YZ125B Monoshock",
+      "YZ125C",
+      "MX Vintage"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-1990-piaggio-vespa-pk50n": {
+    "tier": "coleccion",
+    "cc": 50,
+    "bikeStyle": "Scooter",
+    "yearMin": 1989,
+    "yearMax": 1995,
+    "priceMinCop": 6500000,
+    "priceMaxCop": 13500000,
+    "kmMin": 8000,
+    "kmMax": 38000,
+    "trims": [
+      "PK 50 N",
+      "PK 50 XL",
+      "Elestart"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-1990-piaggio-vespa-pk50n-tuned": {
+    "tier": "coleccion",
+    "cc": 50,
+    "bikeStyle": "Scooter",
+    "yearMin": 1989,
+    "yearMax": 1995,
+    "priceMinCop": 8000000,
+    "priceMaxCop": 15000000,
+    "kmMin": 4000,
+    "kmMax": 25000,
+    "trims": [
+      "PK 50 N Polini",
+      "PK 50 Malossi",
+      "Sport Tuned"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-2023-kawasaki-klx230r": {
+    "tier": "medio",
+    "cc": 233,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2020,
+    "yearMax": 2025,
+    "priceMinCop": 19000000,
+    "priceMaxCop": 28000000,
+    "kmMin": 1200,
+    "kmMax": 15000,
+    "trims": [
+      "KLX 230R",
+      "KLX 230R S",
+      "Enduro Trail"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-2025-motoe": {
+    "tier": "exotico",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 380000000,
+    "priceMaxCop": 650000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "V21L MotoE",
+      "Aruba Cloud Spec",
+      "Pramac Racing"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-2025-ohvale-gp2-190": {
+    "tier": "nicho",
+    "cc": 190,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2025,
+    "priceMinCop": 22000000,
+    "priceMaxCop": 33000000,
+    "kmMin": 200,
+    "kmMax": 3500,
+    "trims": [
+      "GP-2 190 Daytona",
+      "FIM MiniGP Spec",
+      "Factory Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-adv150": {
+    "tier": "medio",
+    "cc": 149,
+    "bikeStyle": "Scooter",
+    "yearMin": 2020,
+    "yearMax": 2024,
+    "priceMinCop": 11500000,
+    "priceMaxCop": 15500000,
+    "kmMin": 4000,
+    "kmMax": 35000,
+    "trims": [
+      "ADV 150 CBS",
+      "ADV 150 ABS",
+      "Special Edition"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-aprilia-mxv450": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2009,
+    "yearMax": 2014,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 45000000,
+    "kmMin": 1500,
+    "kmMax": 14000,
+    "trims": [
+      "MXV 450 V-Twin",
+      "Supermoto Spec",
+      "Factory Racing"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-aprilia-rs660-trofeo": {
+    "tier": "premium",
+    "cc": 659,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2021,
+    "yearMax": 2025,
+    "priceMinCop": 55000000,
+    "priceMaxCop": 78000000,
+    "kmMin": 400,
+    "kmMax": 6500,
+    "trims": [
+      "RS 660 Trofeo",
+      "Factory Works",
+      "Extrema Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-aprilia-rsv4-1100": {
+    "tier": "premium",
+    "cc": 1099,
+    "bikeStyle": "Superbike",
+    "yearMin": 2021,
+    "yearMax": 2025,
+    "priceMinCop": 95000000,
+    "priceMaxCop": 135000000,
+    "kmMin": 1500,
+    "kmMax": 18000,
+    "trims": [
+      "RSV4 1100 Base",
+      "Speed White",
+      "Dark Losail"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-aprilia-rsv4-1100-factory": {
+    "tier": "premium",
+    "cc": 1099,
+    "bikeStyle": "Superbike",
+    "yearMin": 2019,
+    "yearMax": 2025,
+    "priceMinCop": 115000000,
+    "priceMaxCop": 165000000,
+    "kmMin": 1200,
+    "kmMax": 16000,
+    "trims": [
+      "Factory Öhlins",
+      "Ultra Dark",
+      "Time Attack"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-aprilia-rsv4rf-2018-nh": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2017,
+    "yearMax": 2019,
+    "priceMinCop": 78000000,
+    "priceMaxCop": 112000000,
+    "kmMin": 3500,
+    "kmMax": 24000,
+    "trims": [
+      "RSV4 RF 2018",
+      "FW-GP",
+      "Limited Edition"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bbrsuperprocrf50": {
+    "tier": "nicho",
+    "cc": 50,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2010,
+    "yearMax": 2024,
+    "priceMinCop": 6500000,
+    "priceMaxCop": 14500000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "BBR Perimeter",
+      "Super Pro 50",
+      "Pit Bike Race"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bebekmodifktm130cc": {
+    "tier": "nicho",
+    "cc": 130,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 11000000,
+    "priceMaxCop": 18500000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "GTX 130 Open",
+      "Body KTM 85",
+      "Grasstrack Pro"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bebekmodifyz130cc": {
+    "tier": "nicho",
+    "cc": 130,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 11000000,
+    "priceMaxCop": 18500000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "GTX 130 Open",
+      "Body YZ 85",
+      "Jupiter Z 130"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bimota-bb3": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2014,
+    "yearMax": 2017,
+    "priceMinCop": 190000000,
+    "priceMaxCop": 265000000,
+    "kmMin": 500,
+    "kmMax": 8500,
+    "trims": [
+      "BB3 Standard",
+      "Alstare Evo",
+      "Carbon Edition"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bmw-hp4-race": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2017,
+    "yearMax": 2019,
+    "priceMinCop": 280000000,
+    "priceMaxCop": 420000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "HP4 Race Carbon",
+      "Track Spec",
+      "Limited 750"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-aprilia-rsv4-1100": {
+    "tier": "exotico",
+    "cc": 1099,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 190000000,
+    "priceMaxCop": 310000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "BSB Superbike",
+      "BSB Superstock",
+      "Factory Race"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-bmw-m1000rr-22": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2021,
+    "yearMax": 2022,
+    "priceMinCop": 195000000,
+    "priceMaxCop": 320000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "BSB Superbike",
+      "TAS Racing",
+      "FHO Racing"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-bmw-m1000rr-23": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 210000000,
+    "priceMaxCop": 340000000,
+    "kmMin": 250,
+    "kmMax": 4500,
+    "trims": [
+      "BSB 2023 Spec",
+      "FHO Racing",
+      "SYNETIQ BMW"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-ducati-v4r": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 220000000,
+    "priceMaxCop": 380000000,
+    "kmMin": 250,
+    "kmMax": 4500,
+    "trims": [
+      "PBM Ducati BSB",
+      "Oxford Products",
+      "Superbike Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-ducati-v4r-v2": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 230000000,
+    "priceMaxCop": 395000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "PBM Evo Spec",
+      "Hager PBM",
+      "Factory BSB"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-honda-cbr1000-rr-r": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 195000000,
+    "priceMaxCop": 320000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "Honda Racing UK",
+      "Hawk Racing",
+      "BSB Superbike"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-kawasaki-zx-10rr": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 190000000,
+    "priceMaxCop": 300000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "FS-3 Kawasaki",
+      "DAO Racing",
+      "BSB Superbike"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-bsb23-yamaha-r1m": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 195000000,
+    "priceMaxCop": 315000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "OMG Racing Yamaha",
+      "McAMS Yamaha",
+      "BSB Superbike"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-calibmatic-200": {
+    "tier": "coleccion",
+    "cc": 200,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 1981,
+    "yearMax": 1994,
+    "priceMinCop": 12000000,
+    "priceMaxCop": 24000000,
+    "kmMin": 15000,
+    "kmMax": 65000,
+    "trims": [
+      "Calibmatic 175",
+      "Swap DT 200",
+      "Restaurada"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-cr500": {
+    "tier": "coleccion",
+    "cc": 491,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 1985,
+    "yearMax": 1991,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 48000000,
+    "kmMin": 1000,
+    "kmMax": 12000,
+    "trims": [
+      "CR500R 1986",
+      "2-Stroke MX",
+      "Restaurada"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-crf155": {
+    "tier": "medio",
+    "cc": 155,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 11500000,
+    "priceMaxCop": 15500000,
+    "kmMin": 3000,
+    "kmMax": 28000,
+    "trims": [
+      "CRF 150L",
+      "Bore Up 155",
+      "Supermoto"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-crosser-depenada": {
+    "tier": "masivo",
+    "cc": 149,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 8500000,
+    "priceMaxCop": 13500000,
+    "kmMin": 8000,
+    "kmMax": 48000,
+    "trims": [
+      "Crosser S ABS",
+      "Crosser Z ABS",
+      "Depenada"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-dt-200r-maladinhaa": {
+    "tier": "coleccion",
+    "cc": 195,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 1994,
+    "yearMax": 2000,
+    "priceMinCop": 14000000,
+    "priceMaxCop": 26000000,
+    "kmMin": 10000,
+    "kmMax": 52000,
+    "trims": [
+      "DT 200R YPVS",
+      "Maladinha Grau",
+      "2T Enduro"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-dt175-carreras": {
+    "tier": "coleccion",
+    "cc": 171,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 1992,
+    "yearMax": 2007,
+    "priceMinCop": 12000000,
+    "priceMaxCop": 22000000,
+    "kmMin": 2000,
+    "kmMax": 24000,
+    "trims": [
+      "DT 175 Carreras",
+      "Motovelocidad 2T",
+      "Supermotard"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ducati-999rs-2006": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2005,
+    "yearMax": 2006,
+    "priceMinCop": 210000000,
+    "priceMaxCop": 360000000,
+    "kmMin": 300,
+    "kmMax": 5000,
+    "trims": [
+      "999RS F06",
+      "Xerox WSBK",
+      "Factory Corsa"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ducati-desmosedici-rr": {
+    "tier": "exotico",
+    "cc": 989,
+    "bikeStyle": "Superbike",
+    "yearMin": 2007,
+    "yearMax": 2008,
+    "priceMinCop": 320000000,
+    "priceMaxCop": 520000000,
+    "kmMin": 400,
+    "kmMax": 9500,
+    "trims": [
+      "D16RR Rosso GP",
+      "Team Version",
+      "Termignoni Race"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ducati-panigale-v4-2018-nh": {
+    "tier": "premium",
+    "cc": 1103,
+    "bikeStyle": "Superbike",
+    "yearMin": 2018,
+    "yearMax": 2020,
+    "priceMinCop": 98000000,
+    "priceMaxCop": 145000000,
+    "kmMin": 2000,
+    "kmMax": 20000,
+    "trims": [
+      "Panigale V4",
+      "Panigale V4 S",
+      "Speciale"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-electric-lightning-ls-218": {
+    "tier": "exotico",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2019,
+    "yearMax": 2025,
+    "priceMinCop": 175000000,
+    "priceMaxCop": 210000000,
+    "kmMin": 500,
+    "kmMax": 8500,
+    "trims": [
+      "LS-218 Standard",
+      "Carbon Edition",
+      "20 kWh Race"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-f800-natalina-j": {
+    "tier": "premium",
+    "cc": 798,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2013,
+    "yearMax": 2018,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 88000000,
+    "kmMin": 12000,
+    "kmMax": 68000,
+    "trims": [
+      "F 800 GS",
+      "Adventure",
+      "Trophy"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gp500-mvagusta-triple": {
+    "tier": "exotico",
+    "cc": 498,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 1966,
+    "yearMax": 1973,
+    "priceMinCop": 450000000,
+    "priceMaxCop": 850000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "500 Three Cylinder",
+      "Agostini GP",
+      "Corsa 500"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gp500-norton-manx": {
+    "tier": "coleccion",
+    "cc": 499,
+    "bikeStyle": "Clásica",
+    "yearMin": 1965,
+    "yearMax": 1968,
+    "priceMinCop": 95000000,
+    "priceMaxCop": 185000000,
+    "kmMin": 500,
+    "kmMax": 8000,
+    "trims": [
+      "Manx 500 Featherbed",
+      "Isle of Man Spec",
+      "Molnar Manx"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gp500-norton-manx-sprint": {
+    "tier": "coleccion",
+    "cc": 499,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 1965,
+    "yearMax": 1968,
+    "priceMinCop": 110000000,
+    "priceMaxCop": 210000000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "Manx Sprint",
+      "Short Stroke",
+      "Race Replica"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gp600-honda-2005-cbr-600-rr": {
+    "tier": "medio",
+    "cc": 599,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2005,
+    "yearMax": 2006,
+    "priceMinCop": 32000000,
+    "priceMaxCop": 48000000,
+    "kmMin": 15000,
+    "kmMax": 52000,
+    "trims": [
+      "CBR600RR 2005",
+      "WSSP Track",
+      "Repsol"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gp80-yamaha-tzr-80-custom": {
+    "tier": "coleccion",
+    "cc": 80,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 1992,
+    "yearMax": 1999,
+    "priceMinCop": 9500000,
+    "priceMaxCop": 15500000,
+    "kmMin": 2000,
+    "kmMax": 18000,
+    "trims": [
+      "TZR 80RR",
+      "GP80 Copa",
+      "2T Custom"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gph-cbr600rr": {
+    "tier": "medio",
+    "cc": 599,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2007,
+    "yearMax": 2012,
+    "priceMinCop": 36000000,
+    "priceMaxCop": 56000000,
+    "kmMin": 12000,
+    "kmMax": 46000,
+    "trims": [
+      "CBR600RR",
+      "C-ABS",
+      "Hannspree Ten Kate"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gph-ek-horse-rl": {
+    "tier": "masivo",
+    "cc": 150,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2012,
+    "yearMax": 2023,
+    "priceMinCop": 4500000,
+    "priceMaxCop": 7500000,
+    "kmMin": 10000,
+    "kmMax": 58000,
+    "trims": [
+      "Horse RL 150",
+      "Horse II",
+      "Owen 150"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-gs310": {
+    "tier": "medio",
+    "cc": 313,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 24000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 4000,
+    "kmMax": 42000,
+    "trims": [
+      "G 310 GS Base",
+      "Rallye",
+      "40 Years GS"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-honda-cbr-1000rr-2005": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2004,
+    "yearMax": 2005,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 88000000,
+    "kmMin": 15000,
+    "kmMax": 48000,
+    "trims": [
+      "CBR1000RR SC57",
+      "Repsol Edition",
+      "HRC"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-honda-crf150r": {
+    "tier": "nicho",
+    "cc": 149,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2016,
+    "yearMax": 2024,
+    "priceMinCop": 18000000,
+    "priceMaxCop": 28000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "CRF 150R",
+      "CRF 150RB Expert",
+      "Motocross"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-honda-motocompo": {
+    "tier": "coleccion",
+    "cc": 49,
+    "bikeStyle": "Scooter",
+    "yearMin": 1981,
+    "yearMax": 1983,
+    "priceMinCop": 11000000,
+    "priceMaxCop": 15500000,
+    "kmMin": 1500,
+    "kmMax": 14000,
+    "trims": [
+      "NCZ50 White",
+      "NCZ50 Red",
+      "NCZ50 Yellow"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-husqvarna-te450": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2007,
+    "yearMax": 2010,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 42000000,
+    "kmMin": 3000,
+    "kmMax": 22000,
+    "trims": [
+      "TE 450",
+      "SMR 450 Conversion",
+      "Centennial"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-k6-suzuki-gsxr-1000": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2005,
+    "yearMax": 2006,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 92000000,
+    "kmMin": 14000,
+    "kmMax": 45000,
+    "trims": [
+      "GSX-R1000 K6",
+      "Yoshimura Edition",
+      "Corona Alstare"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-kawasaki-zx10r-2008": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2008,
+    "yearMax": 2010,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 95000000,
+    "kmMin": 12000,
+    "kmMax": 42000,
+    "trims": [
+      "ZX-10R 2008",
+      "KRT Green",
+      "Monster Energy"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-klx155": {
+    "tier": "masivo",
+    "cc": 155,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 11500000,
+    "priceMaxCop": 15500000,
+    "kmMin": 4000,
+    "kmMax": 35000,
+    "trims": [
+      "KLX 150L",
+      "KLX 150BF",
+      "Bore Up 155"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ktm450exc": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2012,
+    "yearMax": 2016,
+    "priceMinCop": 32000000,
+    "priceMaxCop": 52000000,
+    "kmMin": 2000,
+    "kmMax": 18000,
+    "trims": [
+      "450 EXC",
+      "Six Days",
+      "Supermoto Conversion"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ktm-duke-200": {
+    "tier": "masivo",
+    "cc": 199,
+    "bikeStyle": "Naked",
+    "yearMin": 2014,
+    "yearMax": 2025,
+    "priceMinCop": 11500000,
+    "priceMaxCop": 18500000,
+    "kmMin": 5000,
+    "kmMax": 52000,
+    "trims": [
+      "200 Duke ABS",
+      "200 Duke NG",
+      "Standard"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ktm-duke-250": {
+    "tier": "medio",
+    "cc": 250,
+    "bikeStyle": "Naked",
+    "yearMin": 2017,
+    "yearMax": 2025,
+    "priceMinCop": 15000000,
+    "priceMaxCop": 24000000,
+    "kmMin": 4000,
+    "kmMax": 48000,
+    "trims": [
+      "ABS",
+      "BS6",
+      "NG"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ktm-duke-390": {
+    "tier": "medio",
+    "cc": 390,
+    "bikeStyle": "Naked",
+    "yearMin": 2014,
+    "yearMax": 2025,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 36000000,
+    "kmMin": 3500,
+    "kmMax": 45000,
+    "trims": [
+      "ABS",
+      "NG",
+      "TFT"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-lander-250-do-j": {
+    "tier": "medio",
+    "cc": 250,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2019,
+    "yearMax": 2025,
+    "priceMinCop": 15500000,
+    "priceMaxCop": 26500000,
+    "kmMin": 5000,
+    "kmMax": 58000,
+    "trims": [
+      "ABS",
+      "Dual Sport",
+      "Connected"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgp09-honda-rc212v-a": {
+    "tier": "exotico",
+    "cc": 800,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2009,
+    "yearMax": 2009,
+    "priceMinCop": 480000000,
+    "priceMaxCop": 780000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "Repsol Honda HRC",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgp09-honda-rc212v-b": {
+    "tier": "exotico",
+    "cc": 800,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2009,
+    "yearMax": 2009,
+    "priceMinCop": 420000000,
+    "priceMaxCop": 680000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "LCR Honda",
+      "Satellite Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgp09-honda-rc212v-c": {
+    "tier": "exotico",
+    "cc": 800,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2009,
+    "yearMax": 2009,
+    "priceMinCop": 410000000,
+    "priceMaxCop": 660000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "San Carlo Gresini",
+      "Scot Racing"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgp09-suzuki-gsvr": {
+    "tier": "exotico",
+    "cc": 800,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2009,
+    "yearMax": 2009,
+    "priceMinCop": 400000000,
+    "priceMaxCop": 650000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "Rizla+ Suzuki XRG1",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgp09-yamaha-yzr-m1": {
+    "tier": "exotico",
+    "cc": 800,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2009,
+    "yearMax": 2009,
+    "priceMinCop": 520000000,
+    "priceMaxCop": 850000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "Fiat Yamaha Factory",
+      "Monster Tech3"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-aprilia-rs-cube-2004": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2004,
+    "yearMax": 2004,
+    "priceMinCop": 360000000,
+    "priceMaxCop": 580000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "MS Aprilia Racing",
+      "Inline-3 Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-ducati-gp03-2003": {
+    "tier": "exotico",
+    "cc": 989,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2003,
+    "yearMax": 2003,
+    "priceMinCop": 450000000,
+    "priceMaxCop": 720000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Ducati Marlboro",
+      "Factory Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-ducati-gp05-2005": {
+    "tier": "exotico",
+    "cc": 989,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2005,
+    "yearMax": 2005,
+    "priceMinCop": 460000000,
+    "priceMaxCop": 740000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Ducati Marlboro",
+      "Factory Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-ducati-gp06-2006": {
+    "tier": "exotico",
+    "cc": 989,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2006,
+    "yearMax": 2006,
+    "priceMinCop": 480000000,
+    "priceMaxCop": 760000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Ducati Marlboro",
+      "Factory Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-honda-rc211v-2003": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2003,
+    "yearMax": 2003,
+    "priceMinCop": 550000000,
+    "priceMaxCop": 900000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Repsol Honda",
+      "Camel Pramac Pons"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-honda-rc211v-2003-evo": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2003,
+    "yearMax": 2003,
+    "priceMinCop": 560000000,
+    "priceMaxCop": 920000000,
+    "kmMin": 400,
+    "kmMax": 5000,
+    "trims": [
+      "HRC Evo Spec",
+      "Factory Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-honda-rc211v-2005": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2005,
+    "yearMax": 2005,
+    "priceMinCop": 500000000,
+    "priceMaxCop": 820000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Repsol Honda",
+      "Movistar Gresini"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-honda-rc211v-2006": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2006,
+    "yearMax": 2006,
+    "priceMinCop": 520000000,
+    "priceMaxCop": 860000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Repsol Honda",
+      "Fortuna Gresini"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-kawasaki-zx-rr-2004": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2004,
+    "yearMax": 2004,
+    "priceMinCop": 390000000,
+    "priceMaxCop": 620000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Kawasaki Racing Team",
+      "Factory Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-kawasaki-zx-rr-2005": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2005,
+    "yearMax": 2005,
+    "priceMinCop": 400000000,
+    "priceMaxCop": 640000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Kawasaki Racing Team",
+      "Factory Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-suzuki-gsv-r-2004": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2004,
+    "yearMax": 2004,
+    "priceMinCop": 390000000,
+    "priceMaxCop": 620000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Team Suzuki MotoGP",
+      "V4 Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-suzuki-gsv-r-2005": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2005,
+    "yearMax": 2005,
+    "priceMinCop": 400000000,
+    "priceMaxCop": 640000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Team Suzuki MotoGP",
+      "V4 Prototype"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-yamaha-yzr-m1-2004": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2004,
+    "yearMax": 2004,
+    "priceMinCop": 580000000,
+    "priceMaxCop": 940000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Gauloises Fortuna",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-yamaha-yzr-m1-2005": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2005,
+    "yearMax": 2005,
+    "priceMinCop": 580000000,
+    "priceMaxCop": 940000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Gauloises Yamaha",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mgph-yamaha-yzr-m1-2006": {
+    "tier": "exotico",
+    "cc": 990,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2006,
+    "yearMax": 2006,
+    "priceMinCop": 550000000,
+    "priceMaxCop": 880000000,
+    "kmMin": 400,
+    "kmMax": 5500,
+    "trims": [
+      "Camel Yamaha",
+      "Tech3 Yamaha"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ml-montadinha-do-descatoj": {
+    "tier": "masivo",
+    "cc": 125,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 1982,
+    "yearMax": 1988,
+    "priceMinCop": 4500000,
+    "priceMaxCop": 9500000,
+    "kmMin": 12000,
+    "kmMax": 68000,
+    "trims": [
+      "Montadinha",
+      "Clásica",
+      "Custom 160"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-aprilia-rsgp": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 580000000,
+    "priceMaxCop": 900000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Aprilia Racing",
+      "Aero Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-aprilia-rsgp-rnf": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 540000000,
+    "priceMaxCop": 840000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "CryptoDATA RNF",
+      "Satellite Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-ducati-gp22-gresini": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 560000000,
+    "priceMaxCop": 860000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Gresini Racing",
+      "Satellite Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-ducati-gp22-mooney": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2022,
+    "yearMax": 2023,
+    "priceMinCop": 560000000,
+    "priceMaxCop": 860000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Mooney VR46",
+      "Satellite Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-ducati-gp23-lenovo": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 620000000,
+    "priceMaxCop": 950000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Ducati Lenovo Team",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-ducati-gp23-pramac": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 600000000,
+    "priceMaxCop": 920000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Prima Pramac Racing",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-honda-castrol": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 540000000,
+    "priceMaxCop": 840000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "LCR Honda Castrol",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-honda-idemitsu": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 540000000,
+    "priceMaxCop": 840000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "LCR Honda Idemitsu",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-honda-repsol": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 580000000,
+    "priceMaxCop": 900000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Repsol Honda Team",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-ktm-rc16-gasgas": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 560000000,
+    "priceMaxCop": 860000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "GASGAS Factory Tech3",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-ktm-rc16-redbull": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 580000000,
+    "priceMaxCop": 900000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Red Bull KTM Factory",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-motogp-2023-yamaha-yzr-m1": {
+    "tier": "exotico",
+    "cc": 1000,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2023,
+    "priceMinCop": 580000000,
+    "priceMaxCop": 900000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Monster Energy Yamaha",
+      "Factory Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mt-07": {
+    "tier": "premium",
+    "cc": 689,
+    "bikeStyle": "Naked",
+    "yearMin": 2021,
+    "yearMax": 2025,
+    "priceMinCop": 44000000,
+    "priceMaxCop": 58000000,
+    "kmMin": 2500,
+    "kmMax": 32000,
+    "trims": [
+      "ABS",
+      "Pure",
+      "Y-AMT"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mt-07-desacato-244-jota": {
+    "tier": "premium",
+    "cc": 689,
+    "bikeStyle": "Naked",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 40000000,
+    "priceMaxCop": 56000000,
+    "kmMin": 3000,
+    "kmMax": 38000,
+    "trims": [
+      "ABS",
+      "Grau Stunt",
+      "Escape Full"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-mt07": {
+    "tier": "premium",
+    "cc": 689,
+    "bikeStyle": "Naked",
+    "yearMin": 2014,
+    "yearMax": 2020,
+    "priceMinCop": 36000000,
+    "priceMaxCop": 48000000,
+    "kmMin": 6000,
+    "kmMax": 48000,
+    "trims": [
+      "ABS",
+      "Standard",
+      "Moto Cage"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-nsr250rsp": {
+    "tier": "coleccion",
+    "cc": 249,
+    "bikeStyle": "Deportiva",
+    "yearMin": 1994,
+    "yearMax": 1996,
+    "priceMinCop": 26000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 5000,
+    "kmMax": 35000,
+    "trims": [
+      "MC28 SP",
+      "Rothmans",
+      "HRC Repsol"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-pitbike-mx": {
+    "tier": "nicho",
+    "cc": 150,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 4500000,
+    "priceMaxCop": 8500000,
+    "kmMin": 500,
+    "kmMax": 8000,
+    "trims": [
+      "150cc YX",
+      "14/12 Dirt"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-pitbike-sm": {
+    "tier": "nicho",
+    "cc": 150,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 5000000,
+    "priceMaxCop": 9500000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "150cc Minimotard",
+      "12-inch Slicks"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-pop-110-maladaa": {
+    "tier": "masivo",
+    "cc": 109,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 4000000,
+    "priceMaxCop": 7500000,
+    "kmMin": 4000,
+    "kmMax": 62000,
+    "trims": [
+      "ES",
+      "CBS",
+      "Grau Custom"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-r1200-do-desacato": {
+    "tier": "premium",
+    "cc": 1170,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2013,
+    "yearMax": 2018,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 95000000,
+    "kmMin": 8000,
+    "kmMax": 78000,
+    "trims": [
+      "Exclusive",
+      "Rallye",
+      "Adventure"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-r15-v4": {
+    "tier": "masivo",
+    "cc": 155,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2022,
+    "yearMax": 2026,
+    "priceMinCop": 12000000,
+    "priceMaxCop": 15500000,
+    "kmMin": 1500,
+    "kmMax": 32000,
+    "trims": [
+      "ABS",
+      "R15M",
+      "Racing Blue"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-r6cup-yamaha-r6-2016": {
+    "tier": "nicho",
+    "cc": 599,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2016,
+    "yearMax": 2016,
+    "priceMinCop": 44000000,
+    "priceMaxCop": 62000000,
+    "kmMin": 800,
+    "kmMax": 12000,
+    "trims": [
+      "R6 Cup Spec",
+      "Track Race"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-road-kawasaki-zx6r-2008": {
+    "tier": "medio",
+    "cc": 599,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2008,
+    "yearMax": 2008,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 38000000,
+    "kmMin": 12000,
+    "kmMax": 52000,
+    "trims": [
+      "Standard",
+      "Special Edition"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-roadglide-bagger": {
+    "tier": "premium",
+    "cc": 1868,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 105000000,
+    "priceMaxCop": 175000000,
+    "kmMin": 3000,
+    "kmMax": 42000,
+    "trims": [
+      "Special 114",
+      "ST",
+      "Custom Bagger"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-s1000xr26": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2020,
+    "yearMax": 2026,
+    "priceMinCop": 85000000,
+    "priceMaxCop": 135000000,
+    "kmMin": 2000,
+    "kmMax": 45000,
+    "trims": [
+      "Standard",
+      "M Package",
+      "Triple Black"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sahara-300-no-artigo": {
+    "tier": "medio",
+    "cc": 293,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2024,
+    "yearMax": 2026,
+    "priceMinCop": 24000000,
+    "priceMaxCop": 31500000,
+    "kmMin": 1000,
+    "kmMax": 22000,
+    "trims": [
+      "Standard",
+      "Rally",
+      "Adventure"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-bmw-s1000rr-2019": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2019,
+    "yearMax": 2019,
+    "priceMinCop": 95000000,
+    "priceMaxCop": 150000000,
+    "kmMin": 1500,
+    "kmMax": 24000,
+    "trims": [
+      "M Package",
+      "Race Spec",
+      "WorldSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-ducati-v4r-2019": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2019,
+    "yearMax": 2019,
+    "priceMinCop": 165000000,
+    "priceMaxCop": 210000000,
+    "kmMin": 1200,
+    "kmMax": 15000,
+    "trims": [
+      "V4 R Homologation",
+      "Akrapovic Race",
+      "WorldSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-gsxr-1000r-2019": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2019,
+    "yearMax": 2019,
+    "priceMinCop": 75000000,
+    "priceMaxCop": 115000000,
+    "kmMin": 2000,
+    "kmMax": 28000,
+    "trims": [
+      "ABS",
+      "Yoshimura Spec",
+      "WorldSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-honda-cbrr1000rr-r-2020": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2020,
+    "yearMax": 2020,
+    "priceMinCop": 110000000,
+    "priceMaxCop": 165000000,
+    "kmMin": 1200,
+    "kmMax": 20000,
+    "trims": [
+      "SP",
+      "HRC Race",
+      "WorldSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-kawasaki-zx10rr-2019": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2019,
+    "yearMax": 2019,
+    "priceMinCop": 85000000,
+    "priceMaxCop": 130000000,
+    "kmMin": 1500,
+    "kmMax": 22000,
+    "trims": [
+      "KRT Edition",
+      "Race Spec",
+      "WorldSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-mvagusta-f4rr-2019": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2015,
+    "yearMax": 2019,
+    "priceMinCop": 135000000,
+    "priceMaxCop": 195000000,
+    "kmMin": 1500,
+    "kmMax": 16000,
+    "trims": [
+      "F4 RR Corsa Corta",
+      "F4 RR Öhlins EC",
+      "F4 RC Reparto Corse"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk1000-yamaha-r1m-2020": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2020,
+    "yearMax": 2024,
+    "priceMinCop": 115000000,
+    "priceMaxCop": 165000000,
+    "kmMin": 1200,
+    "kmMax": 18000,
+    "trims": [
+      "YZF-R1M Carbon",
+      "YZF-R1M GYTR",
+      "YZF-R1M Race Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-bmw-bonovo-action": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 260000000,
+    "priceMaxCop": 390000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "Bonovo Action WSBK #45",
+      "Bonovo Action WSBK #31",
+      "M 1000 RR WSBK Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-bmw-rokit-motorrad-team": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 320000000,
+    "priceMaxCop": 480000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "ROKiT BMW Factory #54",
+      "ROKiT BMW Factory #60",
+      "M 1000 RR Factory WSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-ducati-aruba-it-racing": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 350000000,
+    "priceMaxCop": 520000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "Aruba.it Factory #1",
+      "Aruba.it Factory #11",
+      "Panigale V4 R WSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-ducati-barni-spark-racing": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 250000000,
+    "priceMaxCop": 370000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "Barni Spark #9 Petrucci",
+      "Panigale V4 R RS24",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-ducati-elf-marc-vds": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 250000000,
+    "priceMaxCop": 370000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "Elf Marc VDS #14",
+      "Panigale V4 R RS24",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-ducati-motocorsa-racing": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 240000000,
+    "priceMaxCop": 360000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "Motocorsa #21 Rinaldi",
+      "Panigale V4 R RS24",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-ducati-team-goeleven": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 250000000,
+    "priceMaxCop": 375000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "Team GoEleven #29 Iannone",
+      "Panigale V4 R RS24",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-gmt94-yamaha-team": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 220000000,
+    "priceMaxCop": 330000000,
+    "kmMin": 350,
+    "kmMax": 5000,
+    "trims": [
+      "GMT94 Yamaha #5",
+      "YZF-R1 GYTR WSBK",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-honda-hrc-team": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 290000000,
+    "priceMaxCop": 430000000,
+    "kmMin": 250,
+    "kmMax": 4200,
+    "trims": [
+      "Team HRC Factory #7",
+      "Team HRC Factory #97",
+      "Fireblade SP WSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-honda-petronas-mie-racing": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 220000000,
+    "priceMaxCop": 325000000,
+    "kmMin": 350,
+    "kmMax": 5000,
+    "trims": [
+      "Petronas MIE #27",
+      "Petronas MIE #95",
+      "Fireblade SP WSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-kawasaki-puccetti-racing": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 225000000,
+    "priceMaxCop": 335000000,
+    "kmMin": 350,
+    "kmMax": 5000,
+    "trims": [
+      "Puccetti Racing #53",
+      "Ninja ZX-10RR WSBK",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-kawasaki-racing-team": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 280000000,
+    "priceMaxCop": 420000000,
+    "kmMin": 250,
+    "kmMax": 4200,
+    "trims": [
+      "KRT Factory #22 Lowes",
+      "KRT Factory #47 Bassani",
+      "Ninja ZX-10RR Factory"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-pata-prometeon-yamaha": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 285000000,
+    "priceMaxCop": 425000000,
+    "kmMin": 250,
+    "kmMax": 4200,
+    "trims": [
+      "Pata Prometeon #55 Locatelli",
+      "Pata Prometeon #65 Rea",
+      "YZF-R1 Factory WSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-yamaha-gytr-grt-team": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 240000000,
+    "priceMaxCop": 360000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "GYTR GRT #77 Aegerter",
+      "GYTR GRT #87 Gardner",
+      "YZF-R1 GYTR WSBK"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sbk24-yamaha-motoxracing-team": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2024,
+    "priceMinCop": 215000000,
+    "priceMaxCop": 320000000,
+    "kmMin": 350,
+    "kmMax": 5000,
+    "trims": [
+      "Motoxracing #28 Ray",
+      "YZF-R1 GYTR WSBK",
+      "WSBK Independent Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-simson-kr51": {
+    "tier": "coleccion",
+    "cc": 50,
+    "bikeStyle": "Clásica",
+    "yearMin": 1965,
+    "yearMax": 1986,
+    "priceMinCop": 5000000,
+    "priceMaxCop": 11500000,
+    "kmMin": 8000,
+    "kmMax": 42000,
+    "trims": [
+      "KR51/1 3-Speed",
+      "KR51/2 E",
+      "KR51/2 L Luxus"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-honda-crf450r": {
+    "tier": "premium",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 42000000,
+    "priceMaxCop": 56000000,
+    "kmMin": 400,
+    "kmMax": 6500,
+    "trims": [
+      "CRF450R Supermoto",
+      "CRF450R Works Edition SM",
+      "CRF450R 50th Anniversary SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-husqvarna-fs-450": {
+    "tier": "premium",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 48000000,
+    "priceMaxCop": 64000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "FS 450 Factory Supermoto",
+      "FS 450 Brembo Spec",
+      "FS 450 Suter Clutch"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-kawasaki-kx450": {
+    "tier": "premium",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 40000000,
+    "priceMaxCop": 54000000,
+    "kmMin": 400,
+    "kmMax": 6500,
+    "trims": [
+      "KX450 Supermoto",
+      "KX450SR Spec",
+      "KX450 Track SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-ktm-450-smr": {
+    "tier": "premium",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 49000000,
+    "priceMaxCop": 66000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "450 SMR Ready to Race",
+      "450 SMR Factory Spec",
+      "450 SMR WP Pro"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-suzuki-rm-z450": {
+    "tier": "medio",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 36000000,
+    "priceMaxCop": 49000000,
+    "kmMin": 500,
+    "kmMax": 7000,
+    "trims": [
+      "RM-Z450 Supermoto",
+      "RM-Z450 Yoshimura SM",
+      "RM-Z450 Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-tm-smk-450-fi": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 52000000,
+    "priceMaxCop": 70000000,
+    "kmMin": 250,
+    "kmMax": 4500,
+    "trims": [
+      "SMK 450 Fi Factory",
+      "SMK 450 Fi World Championship",
+      "SMK 450 Fi Corse"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2023-yamaha-yz450f": {
+    "tier": "premium",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 43000000,
+    "priceMaxCop": 58000000,
+    "kmMin": 400,
+    "kmMax": 6500,
+    "trims": [
+      "YZ450F Supermoto",
+      "YZ450F Monster Energy SM",
+      "YZ450F GYTR SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2024-beta-rx-450": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 44000000,
+    "priceMaxCop": 59000000,
+    "kmMin": 300,
+    "kmMax": 5000,
+    "trims": [
+      "RX 450 Supermoto",
+      "RX 450 Factory SM",
+      "RX 450 Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2024-gasgas-ms-450f": {
+    "tier": "premium",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 45000000,
+    "priceMaxCop": 60000000,
+    "kmMin": 300,
+    "kmMax": 5000,
+    "trims": [
+      "MC 450F Supermoto",
+      "MC 450F Factory Edition SM",
+      "SM 450F Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2025-fantic-xxf-450": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2025,
+    "yearMax": 2025,
+    "priceMinCop": 45000000,
+    "priceMaxCop": 61000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "XXF 450 Supermoto",
+      "XXF 450 Racing",
+      "XXF 450 Factory SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm1oem-2025-triumph-tf-450-rc": {
+    "tier": "nicho",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2025,
+    "yearMax": 2026,
+    "priceMinCop": 48000000,
+    "priceMaxCop": 64000000,
+    "kmMin": 200,
+    "kmMax": 3500,
+    "trims": [
+      "TF 450-RC Ricky Carmichael",
+      "TF 450-RC Supermoto",
+      "TF 450-RC Akrapovič"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2023-honda-crf250r": {
+    "tier": "medio",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 400,
+    "kmMax": 6500,
+    "trims": [
+      "CRF250R Supermoto",
+      "CRF250R Track SM",
+      "CRF250R Showa Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2023-husqvarna-fs-250": {
+    "tier": "premium",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 29000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "FS 250 Supermoto",
+      "FC 250 Rockstar SM",
+      "FS 250 Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2023-kawasaki-kx250": {
+    "tier": "medio",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 26500000,
+    "priceMaxCop": 33500000,
+    "kmMin": 400,
+    "kmMax": 6500,
+    "trims": [
+      "KX250 Supermoto",
+      "KX250 Pro Circuit SM",
+      "KX250 Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2023-ktm-250-smr": {
+    "tier": "premium",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 28500000,
+    "priceMaxCop": 34000000,
+    "kmMin": 300,
+    "kmMax": 5500,
+    "trims": [
+      "250 SMR Supermoto",
+      "250 SX-F SM Build",
+      "250 SMR Factory"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2023-suzuki-rm-z250": {
+    "tier": "medio",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2024,
+    "priceMinCop": 24000000,
+    "priceMaxCop": 31500000,
+    "kmMin": 500,
+    "kmMax": 7000,
+    "trims": [
+      "RM-Z250 Supermoto",
+      "RM-Z250 Yoshimura SM",
+      "RM-Z250 Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2023-tm-smk-250-fi": {
+    "tier": "nicho",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 29000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 250,
+    "kmMax": 4500,
+    "trims": [
+      "SMK 250 Fi Factory",
+      "SMK 250 Fi Corse",
+      "SMK 250 Fi Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2024-gasgas-ms-250f": {
+    "tier": "premium",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 27500000,
+    "priceMaxCop": 34000000,
+    "kmMin": 300,
+    "kmMax": 5000,
+    "trims": [
+      "MC 250F Supermoto",
+      "MC 250F Factory Edition SM",
+      "SM 250F Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2024-triumph-tf-250-x": {
+    "tier": "nicho",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 28500000,
+    "priceMaxCop": 34000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "TF 250-X Supermoto",
+      "TF 250-X Akrapovič SM",
+      "TF 250-X Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2024-yamaha-yz250f": {
+    "tier": "premium",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 350,
+    "kmMax": 5500,
+    "trims": [
+      "YZ250F Supermoto",
+      "YZ250F 50th Anniversary SM",
+      "YZ250F Monster Energy SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm2oem-2025-fantic-xxf-250": {
+    "tier": "nicho",
+    "cc": 249,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2025,
+    "yearMax": 2025,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 34000000,
+    "kmMin": 200,
+    "kmMax": 3500,
+    "trims": [
+      "XXF 250 Supermoto",
+      "XXF 250 Racing",
+      "XXF 250 Track SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sm-2018-honda-crf450r": {
+    "tier": "medio",
+    "cc": 449,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2017,
+    "yearMax": 2019,
+    "priceMinCop": 29000000,
+    "priceMaxCop": 39000000,
+    "kmMin": 1200,
+    "kmMax": 12000,
+    "trims": [
+      "CRF450R Supermoto",
+      "CRF450R HRC SM",
+      "CRF450R Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-smcoem-1996-honda-cr250": {
+    "tier": "coleccion",
+    "cc": 249,
+    "bikeStyle": "Clásica",
+    "yearMin": 1995,
+    "yearMax": 1996,
+    "priceMinCop": 15000000,
+    "priceMaxCop": 25000000,
+    "kmMin": 2500,
+    "kmMax": 18000,
+    "trims": [
+      "CR250R 2T Supermoto",
+      "CR250R Elsinore Tribute",
+      "CR250R FMF Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-smcoem-2002-kawasaki-kx250": {
+    "tier": "coleccion",
+    "cc": 249,
+    "bikeStyle": "Clásica",
+    "yearMin": 2001,
+    "yearMax": 2002,
+    "priceMinCop": 14000000,
+    "priceMaxCop": 23000000,
+    "kmMin": 2500,
+    "kmMax": 18000,
+    "trims": [
+      "KX250 2T Supermoto",
+      "KX250 Pro Circuit SM",
+      "KX250 Vintage SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-smcoem-2003-suzuki-rm250": {
+    "tier": "coleccion",
+    "cc": 249,
+    "bikeStyle": "Clásica",
+    "yearMin": 2003,
+    "yearMax": 2004,
+    "priceMinCop": 14500000,
+    "priceMaxCop": 24000000,
+    "kmMin": 2500,
+    "kmMax": 18000,
+    "trims": [
+      "RM250 2T Supermoto",
+      "RM250 Factory SM",
+      "RM250 Vintage SM"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-smeoem-2018-alta-redshift-mxr": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2018,
+    "yearMax": 2018,
+    "priceMinCop": 36000000,
+    "priceMaxCop": 52000000,
+    "kmMin": 500,
+    "kmMax": 6000,
+    "trims": [
+      "Redshift MXR Supermoto",
+      "Redshift SM",
+      "Redshift R-Pack"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-smeoem-2023-stark-varg": {
+    "tier": "premium",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 48000000,
+    "priceMaxCop": 66000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "VARG 80 HP Alpha",
+      "VARG 60 HP Standard",
+      "VARG Supermoto"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-sn-aprilia-tuonov4factory": {
+    "tier": "premium",
+    "cc": 1077,
+    "bikeStyle": "Naked",
+    "yearMin": 2019,
+    "yearMax": 2024,
+    "priceMinCop": 78000000,
+    "priceMaxCop": 115000000,
+    "kmMin": 1500,
+    "kmMax": 22000,
+    "trims": [
+      "Tuono V4 1100 Factory",
+      "Tuono V4 Factory Ultra Dark",
+      "Tuono V4 Factory SE-09"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sn-kawasaki-z1000-race": {
+    "tier": "premium",
+    "cc": 1043,
+    "bikeStyle": "Naked",
+    "yearMin": 2017,
+    "yearMax": 2022,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 88000000,
+    "kmMin": 2500,
+    "kmMax": 28000,
+    "trims": [
+      "Z1000 R Edition",
+      "Z1000 Race Spec",
+      "Z1000 ABS"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sn-ktm-1290-race": {
+    "tier": "premium",
+    "cc": 1301,
+    "bikeStyle": "Naked",
+    "yearMin": 2020,
+    "yearMax": 2023,
+    "priceMinCop": 76000000,
+    "priceMaxCop": 108000000,
+    "kmMin": 1800,
+    "kmMax": 24000,
+    "trims": [
+      "1290 Super Duke R",
+      "1290 Super Duke R EVO",
+      "1290 Super Duke RR"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sn-ktm-1290-superduker-sc": {
+    "tier": "premium",
+    "cc": 1301,
+    "bikeStyle": "Naked",
+    "yearMin": 2020,
+    "yearMax": 2023,
+    "priceMinCop": 78000000,
+    "priceMaxCop": 112000000,
+    "kmMin": 1500,
+    "kmMax": 22000,
+    "trims": [
+      "1290 Super Duke R SC-Project",
+      "1290 Super Duke R EVO",
+      "1290 Super Duke R Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-sn-yamaha-mt10-race": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Naked",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 68000000,
+    "priceMaxCop": 96000000,
+    "kmMin": 2000,
+    "kmMax": 25000,
+    "trims": [
+      "MT-10 SP",
+      "MT-10 Race Spec",
+      "MT-10 Akrapovič"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ssp-2008-ducati-749r": {
+    "tier": "coleccion",
+    "cc": 749,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2004,
+    "yearMax": 2008,
+    "priceMinCop": 48000000,
+    "priceMaxCop": 74000000,
+    "kmMin": 2500,
+    "kmMax": 22000,
+    "trims": [
+      "749R Carbon",
+      "749R Monoposto",
+      "749RS Supersport"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-ssp-2012-suzuki-gsx-r600": {
+    "tier": "premium",
+    "cc": 599,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2011,
+    "yearMax": 2015,
+    "priceMinCop": 34000000,
+    "priceMaxCop": 49000000,
+    "kmMin": 6000,
+    "kmMax": 38000,
+    "trims": [
+      "GSX-R600 L2",
+      "GSX-R600 Yoshimura",
+      "GSX-R600 Supersport"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-2025-no-desacato": {
+    "tier": "masivo",
+    "cc": 162,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 9000000,
+    "priceMaxCop": 13500000,
+    "kmMin": 1500,
+    "kmMax": 24000,
+    "trims": [
+      "CG 160 Start ESD",
+      "CG 160 Start Montadinha",
+      "CG 160 Start CBS"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-branca-desa244j": {
+    "tier": "masivo",
+    "cc": 162,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2022,
+    "yearMax": 2025,
+    "priceMinCop": 8500000,
+    "priceMaxCop": 13000000,
+    "kmMin": 2500,
+    "kmMax": 32000,
+    "trims": [
+      "CG 160 Start Branca",
+      "CG 160 Start Montadinha",
+      "CG 160 Start 244"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-na-chapa": {
+    "tier": "masivo",
+    "cc": 162,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2022,
+    "yearMax": 2025,
+    "priceMinCop": 8500000,
+    "priceMaxCop": 12500000,
+    "kmMin": 3000,
+    "kmMax": 35000,
+    "trims": [
+      "CG 160 Start ESD",
+      "CG 160 Start Na Chapa",
+      "CG 160 Start Grau"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-no-desacato": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 7500000,
+    "priceMaxCop": 12500000,
+    "kmMin": 4000,
+    "kmMax": 58000,
+    "trims": [
+      "CG 160 Start",
+      "Start 160 CBS",
+      "Montadinha Grau"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-no-pelo-244": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 7500000,
+    "priceMaxCop": 12500000,
+    "kmMin": 4500,
+    "kmMax": 60000,
+    "trims": [
+      "CG 160 Start",
+      "Start 160 CBS",
+      "Estilo 244 Grau"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-no-pelo-natalina": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 8000000,
+    "priceMaxCop": 13000000,
+    "kmMin": 4000,
+    "kmMax": 55000,
+    "trims": [
+      "CG 160 Start",
+      "Edición Natalina",
+      "Montadinha"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-160-nos-pipoko": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 7500000,
+    "priceMaxCop": 12500000,
+    "kmMin": 5000,
+    "kmMax": 62000,
+    "trims": [
+      "CG 160 Start",
+      "Start 160 CBS",
+      "Escape Direto"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-da-live": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2017,
+    "yearMax": 2025,
+    "priceMinCop": 7500000,
+    "priceMaxCop": 12500000,
+    "kmMin": 4000,
+    "kmMax": 58000,
+    "trims": [
+      "CG 160 Start",
+      "Start 160 CBS",
+      "Montadinha"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-desmiolada": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 7500000,
+    "priceMaxCop": 12000000,
+    "kmMin": 5000,
+    "kmMax": 64000,
+    "trims": [
+      "CG 160 Start",
+      "Escape Desmiolado",
+      "Start 160 CBS"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-start-no-modelin-brasileiro": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 8000000,
+    "priceMaxCop": 13000000,
+    "kmMin": 4000,
+    "kmMax": 55000,
+    "trims": [
+      "CG 160 Start",
+      "Modelinho Brasileiro",
+      "Montadinha"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-street-2015-honda-rc213v-s": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2015,
+    "yearMax": 2017,
+    "priceMinCop": 650000000,
+    "priceMaxCop": 850000000,
+    "kmMin": 200,
+    "kmMax": 3500,
+    "trims": [
+      "Standard",
+      "Carbon",
+      "HRC Tricolor"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-street-2015-honda-rc213v-s-kit": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2015,
+    "yearMax": 2017,
+    "priceMinCop": 750000000,
+    "priceMaxCop": 950000000,
+    "kmMin": 200,
+    "kmMax": 2500,
+    "trims": [
+      "Sports Kit HRC",
+      "Race Spec",
+      "Carbon Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-surron-jetblack-mx": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2021,
+    "yearMax": 2025,
+    "priceMinCop": 18500000,
+    "priceMaxCop": 26500000,
+    "kmMin": 300,
+    "kmMax": 6500,
+    "trims": [
+      "Light Bee X MX",
+      "3-Speed MX",
+      "Jetblack Off-Road"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-surron-jetblack-sm": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2021,
+    "yearMax": 2025,
+    "priceMinCop": 19500000,
+    "priceMaxCop": 27500000,
+    "kmMin": 300,
+    "kmMax": 6500,
+    "trims": [
+      "Supermoto",
+      "3-Speed SM",
+      "Urban Jetblack"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-surron-v3-mx": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2022,
+    "yearMax": 2025,
+    "priceMinCop": 19000000,
+    "priceMaxCop": 26000000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "Light Bee X MX",
+      "Enduro",
+      "Off-Road"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-surron-v3-sm": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2022,
+    "yearMax": 2025,
+    "priceMinCop": 20000000,
+    "priceMaxCop": 27500000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "Supermoto",
+      "L1e Street Legal",
+      "SM Edition"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-suter-mmx-500": {
+    "tier": "exotico",
+    "cc": 576,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2015,
+    "yearMax": 2018,
+    "priceMinCop": 450000000,
+    "priceMaxCop": 620000000,
+    "kmMin": 200,
+    "kmMax": 2500,
+    "trims": [
+      "MMX 500 GP",
+      "Carbon Edition",
+      "Isle of Man TT Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-suzuki-gsxr-1000-2007": {
+    "tier": "premium",
+    "cc": 999,
+    "bikeStyle": "Superbike",
+    "yearMin": 2007,
+    "yearMax": 2008,
+    "priceMinCop": 34000000,
+    "priceMaxCop": 46000000,
+    "kmMin": 14000,
+    "kmMax": 48000,
+    "trims": [
+      "GSX-R1000 K7",
+      "GSX-R1000 K8",
+      "Yoshimura Edition"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-t2rn": {
+    "tier": "nicho",
+    "cc": 390,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2021,
+    "yearMax": 2024,
+    "priceMinCop": 28000000,
+    "priceMaxCop": 38000000,
+    "kmMin": 400,
+    "kmMax": 8000,
+    "trims": [
+      "Origen 390 Cup",
+      "Track Spec",
+      "SSP300"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-talaria-sting": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2022,
+    "yearMax": 2025,
+    "priceMinCop": 19000000,
+    "priceMaxCop": 26500000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "Sting MX3",
+      "Sting R MX4",
+      "L1e Street"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "gpb-td-yamaha-fzr-750rr": {
+    "tier": "coleccion",
+    "cc": 749,
+    "bikeStyle": "Clásica",
+    "yearMin": 1989,
+    "yearMax": 1992,
+    "priceMinCop": 65000000,
+    "priceMaxCop": 110000000,
+    "kmMin": 6000,
+    "kmMax": 35000,
+    "trims": [
+      "OW01 Homologation",
+      "SP Race Kit",
+      "WSBK Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-tigger-no-modelao-natal-j": {
+    "tier": "premium",
+    "cc": 888,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2020,
+    "yearMax": 2025,
+    "priceMinCop": 62000000,
+    "priceMaxCop": 84000000,
+    "kmMin": 6000,
+    "kmMax": 42000,
+    "trims": [
+      "GT Pro",
+      "Rally Pro",
+      "Edición Natal"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-tigger-sport-660-j": {
+    "tier": "premium",
+    "cc": 660,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2022,
+    "yearMax": 2026,
+    "priceMinCop": 48000000,
+    "priceMaxCop": 60000000,
+    "kmMin": 3000,
+    "kmMax": 28000,
+    "trims": [
+      "Tiger Sport 660 ABS",
+      "Touring Pack",
+      "Quickshifter Edition"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-titan-160-modelo-244": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 8500000,
+    "priceMaxCop": 14000000,
+    "kmMin": 4000,
+    "kmMax": 58000,
+    "trims": [
+      "CG 160 Titan EX",
+      "Titan CBS",
+      "Estilo 244"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-titan-160-no-modelin": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 8500000,
+    "priceMaxCop": 14000000,
+    "kmMin": 4000,
+    "kmMax": 56000,
+    "trims": [
+      "CG 160 Titan EX",
+      "Titan CBS",
+      "Montadinha"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-titan-no-modelin-244": {
+    "tier": "masivo",
+    "cc": 160,
+    "bikeStyle": "Urbana / Calle",
+    "yearMin": 2016,
+    "yearMax": 2025,
+    "priceMinCop": 8500000,
+    "priceMaxCop": 14000000,
+    "kmMin": 4500,
+    "kmMax": 60000,
+    "trims": [
+      "CG 160 Titan EX",
+      "Titan 244",
+      "Montadinha"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-tracer-900-desacato-j": {
+    "tier": "premium",
+    "cc": 847,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2016,
+    "yearMax": 2021,
+    "priceMinCop": 46000000,
+    "priceMaxCop": 64000000,
+    "kmMin": 8000,
+    "kmMax": 52000,
+    "trims": [
+      "Tracer 900 ABS",
+      "Tracer 900 GT",
+      "Sport Touring"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-twin-do-desacato": {
+    "tier": "premium",
+    "cc": 1084,
+    "bikeStyle": "Adventure / Touring",
+    "yearMin": 2020,
+    "yearMax": 2025,
+    "priceMinCop": 72000000,
+    "priceMaxCop": 98000000,
+    "kmMin": 6000,
+    "kmMax": 45000,
+    "trims": [
+      "Africa Twin Standard",
+      "Adventure Sports",
+      "Tricolor HRC"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-vr-aprilia-rs125r-1996": {
+    "tier": "coleccion",
+    "cc": 125,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 1995,
+    "yearMax": 1997,
+    "priceMinCop": 24000000,
+    "priceMaxCop": 42000000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "RS 125R GP",
+      "Factory Works 2T",
+      "Nastro Azzurro"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wr155": {
+    "tier": "medio",
+    "cc": 155,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2020,
+    "yearMax": 2025,
+    "priceMinCop": 14500000,
+    "priceMaxCop": 19000000,
+    "kmMin": 2000,
+    "kmMax": 28000,
+    "trims": [
+      "WR 155R Standard",
+      "VVA Dual Sport",
+      "Monster Energy"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wsbk-2015-bimota-bb3": {
+    "tier": "exotico",
+    "cc": 999,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2014,
+    "yearMax": 2016,
+    "priceMinCop": 195000000,
+    "priceMaxCop": 265000000,
+    "kmMin": 300,
+    "kmMax": 4500,
+    "trims": [
+      "BB3 WSBK Alstare",
+      "BB3 EVO",
+      "Corse Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wsbk-2015-mv-agusta-f4-rr": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2014,
+    "yearMax": 2016,
+    "priceMinCop": 190000000,
+    "priceMaxCop": 250000000,
+    "kmMin": 300,
+    "kmMax": 5000,
+    "trims": [
+      "F4 RR Reparto Corse",
+      "F4 RC WSBK",
+      "Corsacorta"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-ducati-v2": {
+    "tier": "exotico",
+    "cc": 955,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 120000000,
+    "priceMaxCop": 175000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Panigale V2 WSSP",
+      "Aruba.it Racing",
+      "Next Generation SSP"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-honda-cbr600rr": {
+    "tier": "premium",
+    "cc": 599,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 72000000,
+    "priceMaxCop": 98000000,
+    "kmMin": 200,
+    "kmMax": 5000,
+    "trims": [
+      "CBR600RR WSSP",
+      "HRC Race Base",
+      "Petronas MIE"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-kawasaki-zx6r": {
+    "tier": "premium",
+    "cc": 636,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 68000000,
+    "priceMaxCop": 95000000,
+    "kmMin": 200,
+    "kmMax": 5000,
+    "trims": [
+      "ZX-6R WSSP",
+      "Puccetti Racing",
+      "KRT Track Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-mv-agusta-f800rr": {
+    "tier": "exotico",
+    "cc": 798,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 115000000,
+    "priceMaxCop": 165000000,
+    "kmMin": 200,
+    "kmMax": 4000,
+    "trims": [
+      "F3 RR Reparto Corse",
+      "WorldSSP Spec",
+      "Motozoo Racing"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-triumph-765rs": {
+    "tier": "premium",
+    "cc": 765,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2023,
+    "yearMax": 2025,
+    "priceMinCop": 76000000,
+    "priceMaxCop": 110000000,
+    "kmMin": 200,
+    "kmMax": 4500,
+    "trims": [
+      "Street Triple 765 RS WSSP",
+      "PTR Triumph",
+      "Moto2 Engine Spec"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-yamaha-r6": {
+    "tier": "premium",
+    "cc": 599,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2021,
+    "yearMax": 2025,
+    "priceMinCop": 74000000,
+    "priceMaxCop": 105000000,
+    "kmMin": 200,
+    "kmMax": 5000,
+    "trims": [
+      "R6 Race",
+      "GYTR WSSP",
+      "Ten Kate Racing"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp24-yamaha-r6-evanbros": {
+    "tier": "exotico",
+    "cc": 599,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2024,
+    "yearMax": 2025,
+    "priceMinCop": 88000000,
+    "priceMaxCop": 125000000,
+    "kmMin": 200,
+    "kmMax": 3500,
+    "trims": [
+      "Evan Bros WorldSSP",
+      "GYTR Factory Spec",
+      "Team Replica"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-wssp300-yamaha-r3": {
+    "tier": "nicho",
+    "cc": 321,
+    "bikeStyle": "Pista / GP",
+    "yearMin": 2020,
+    "yearMax": 2025,
+    "priceMinCop": 30000000,
+    "priceMaxCop": 42000000,
+    "kmMin": 300,
+    "kmMax": 6000,
+    "trims": [
+      "R3 WorldSSP300",
+      "GYTR Cup",
+      "bLU cRU"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xj6-no-desacato-j": {
+    "tier": "medio",
+    "cc": 600,
+    "bikeStyle": "Naked",
+    "yearMin": 2010,
+    "yearMax": 2016,
+    "priceMinCop": 22000000,
+    "priceMaxCop": 31000000,
+    "kmMin": 18000,
+    "kmMax": 65000,
+    "trims": [
+      "XJ6 N",
+      "XJ6 N ABS",
+      "Só o Cano"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xre-300-adv-j": {
+    "tier": "medio",
+    "cc": 291,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 17000000,
+    "priceMaxCop": 24500000,
+    "kmMin": 6000,
+    "kmMax": 48000,
+    "trims": [
+      "XRE 300 ABS",
+      "XRE 300 Adventure",
+      "Rally"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xre-300-adv-sacada": {
+    "tier": "medio",
+    "cc": 291,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2018,
+    "yearMax": 2024,
+    "priceMinCop": 17000000,
+    "priceMaxCop": 24500000,
+    "kmMin": 6500,
+    "kmMax": 50000,
+    "trims": [
+      "XRE 300 Adventure",
+      "XRE 300 ABS",
+      "Grau Sacada"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xre-dos-rocam": {
+    "tier": "medio",
+    "cc": 291,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2016,
+    "yearMax": 2023,
+    "priceMinCop": 16500000,
+    "priceMaxCop": 23500000,
+    "kmMin": 8000,
+    "kmMax": 55000,
+    "trims": [
+      "XRE 300 ROCAM",
+      "XRE 300 ABS",
+      "Policial"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xre-modelao-d-natal-j": {
+    "tier": "medio",
+    "cc": 291,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2019,
+    "yearMax": 2024,
+    "priceMinCop": 17500000,
+    "priceMaxCop": 24500000,
+    "kmMin": 5000,
+    "kmMax": 45000,
+    "trims": [
+      "XRE 300 ABS",
+      "Edición Natal",
+      "Adventure"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xt-660-dos-rocam": {
+    "tier": "medio",
+    "cc": 660,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2008,
+    "yearMax": 2016,
+    "priceMinCop": 34000000,
+    "priceMaxCop": 45000000,
+    "kmMin": 16000,
+    "kmMax": 68000,
+    "trims": [
+      "XT 660R",
+      "ROCAM Especial",
+      "Meiota"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-xt-660-no-desacato": {
+    "tier": "medio",
+    "cc": 660,
+    "bikeStyle": "Enduro / Cross",
+    "yearMin": 2008,
+    "yearMax": 2016,
+    "priceMinCop": 34000000,
+    "priceMaxCop": 46000000,
+    "kmMin": 15000,
+    "kmMax": 65000,
+    "trims": [
+      "XT 660R",
+      "Meiota Grau",
+      "Supermoto"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-yamaha-yzf-r1-2008": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2007,
+    "yearMax": 2008,
+    "priceMinCop": 29000000,
+    "priceMaxCop": 40000000,
+    "kmMin": 15000,
+    "kmMax": 48000,
+    "trims": [
+      "YZF-R1 Standard",
+      "Team Yamaha Blue",
+      "Fiat Yamaha Replica"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-yamaha-yzf-r1m-2021": {
+    "tier": "exotico",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2020,
+    "yearMax": 2024,
+    "priceMinCop": 125000000,
+    "priceMaxCop": 165000000,
+    "kmMin": 1200,
+    "kmMax": 12000,
+    "trims": [
+      "R1M Carbon",
+      "Öhlins ERS",
+      "GYTR Track"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-yamaharx115": {
+    "tier": "coleccion",
+    "cc": 115,
+    "bikeStyle": "Clásica",
+    "yearMin": 1992,
+    "yearMax": 2006,
+    "priceMinCop": 7500000,
+    "priceMaxCop": 15500000,
+    "kmMin": 18000,
+    "kmMax": 78000,
+    "trims": [
+      "RX 115 Special",
+      "RX 115S",
+      "Restaurada Original"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-yzf-r7": {
+    "tier": "premium",
+    "cc": 689,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2022,
+    "yearMax": 2026,
+    "priceMinCop": 48000000,
+    "priceMaxCop": 60000000,
+    "kmMin": 1500,
+    "kmMax": 18000,
+    "trims": [
+      "YZF-R7 ABS",
+      "60th Anniversary",
+      "Intensity White"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-z4": {
+    "tier": "medio",
+    "cc": 399,
+    "bikeStyle": "Naked",
+    "yearMin": 2019,
+    "yearMax": 2024,
+    "priceMinCop": 20500000,
+    "priceMaxCop": 35000000,
+    "kmMin": 3000,
+    "kmMax": 38000,
+    "trims": [
+      "Z400 ABS",
+      "KRT Edition",
+      "Metallic Matte"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "gpb-zx10r-2009": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Superbike",
+    "yearMin": 2008,
+    "yearMax": 2010,
+    "priceMinCop": 32000000,
+    "priceMaxCop": 44000000,
+    "kmMin": 14000,
+    "kmMax": 45000,
+    "trims": [
+      "ZX-10R Standard",
+      "Lime Green",
+      "Monster Energy"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "bng-moto-aerox-mutapalli-addons": {
+    "tier": "masivo",
+    "cc": 155,
+    "bikeStyle": "Scooter",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 9500000,
+    "priceMaxCop": 13500000,
+    "kmMin": 3500,
+    "kmMax": 42000,
+    "trims": [
+      "Aerox 155 ABS",
+      "Connected CyberCity",
+      "R-Version"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "bng-moto-iran-honda-cb-1000-modland": {
+    "tier": "premium",
+    "cc": 998,
+    "bikeStyle": "Naked",
+    "yearMin": 2018,
+    "yearMax": 2025,
+    "priceMinCop": 55000000,
+    "priceMaxCop": 72000000,
+    "kmMin": 4000,
+    "kmMax": 32000,
+    "trims": [
+      "CB1000R Neo Sports Café",
+      "Black Edition",
+      "CB1000R ABS"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "bng-moto-kukirinscooter0-4-modland": {
+    "tier": "nicho",
+    "cc": 0,
+    "bikeStyle": "Eléctrica",
+    "yearMin": 2023,
+    "yearMax": 2026,
+    "priceMinCop": 5000000,
+    "priceMaxCop": 7500000,
+    "kmMin": 200,
+    "kmMax": 3500,
+    "trims": [
+      "G4 2000W",
+      "G4 Off-Road 60V",
+      "G4 Max"
+    ],
+    "transmissions": [
+      "Automática"
+    ],
+    "fuels": [
+      "Eléctrico"
+    ]
+  },
+  "bng-moto-mankifix-mutapalli": {
+    "tier": "nicho",
+    "cc": 124,
+    "bikeStyle": "Clásica",
+    "yearMin": 2019,
+    "yearMax": 2025,
+    "priceMinCop": 18000000,
+    "priceMaxCop": 26000000,
+    "kmMin": 1200,
+    "kmMax": 15000,
+    "trims": [
+      "Monkey 125 ABS",
+      "5-Speed",
+      "Pearl Nebula Red"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  },
+  "bng-moto-yamaha-yzf-r15-advanced-version-v34-2023-by-speedline-modland": {
+    "tier": "masivo",
+    "cc": 155,
+    "bikeStyle": "Deportiva",
+    "yearMin": 2022,
+    "yearMax": 2026,
+    "priceMinCop": 12500000,
+    "priceMaxCop": 16500000,
+    "kmMin": 2000,
+    "kmMax": 32000,
+    "trims": [
+      "R15 V4 ABS",
+      "R15M",
+      "Monster Energy"
+    ],
+    "transmissions": [
+      "Mecánica"
+    ],
+    "fuels": [
+      "Gasolina"
+    ]
+  }
+}

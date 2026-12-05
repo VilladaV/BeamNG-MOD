@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import {
   BadgeCheck,
+  Bike,
   Calendar,
   Car,
   CheckCircle2,
@@ -56,6 +57,7 @@ export function TuCarroListingModal({
   const photos = listing.photos.length > 0 ? listing.photos : [listing.gamePreviewUrl ?? ''];
   const currentPhoto = showGameView && listing.gamePreviewUrl ? listing.gamePreviewUrl : photos[photoIndex % photos.length];
 
+  const isMoto = listing.vehicleType === 'moto';
   const canAfford = balanceCop >= listing.priceCop;
   const missingCop = Math.max(0, listing.priceCop - balanceCop);
   const discountPct = listing.previousPriceCop
@@ -223,11 +225,15 @@ export function TuCarroListingModal({
 
               <div className="grid grid-cols-1 gap-2.5 text-xs sm:grid-cols-2">
                 <div className="rounded-xl border-2 border-zinc-200 bg-zinc-50 p-2.5">
-                  <p className="font-black text-zinc-900">Pintura y carrocería</p>
+                  <p className="font-black text-zinc-900">
+                    {isMoto ? 'Carenaje, pintura y chasis' : 'Pintura y carrocería'}
+                  </p>
                   <p className="mt-0.5 text-zinc-700">{listing.paintCondition}</p>
                 </div>
                 <div className="rounded-xl border-2 border-zinc-200 bg-zinc-50 p-2.5">
-                  <p className="font-black text-zinc-900">Interior y tapicería</p>
+                  <p className="font-black text-zinc-900">
+                    {isMoto ? 'Kit de arrastre / Transmisión final' : 'Interior y tapicería'}
+                  </p>
                   <p className="mt-0.5 text-zinc-700">{listing.interiorCondition}</p>
                 </div>
                 <div className="rounded-xl border-2 border-zinc-200 bg-zinc-50 p-2.5">
@@ -271,7 +277,12 @@ export function TuCarroListingModal({
             <div className="rounded-2xl border-[2.5px] border-zinc-900 bg-white p-4 shadow-[0_4px_0_#18181b]">
               <div className="flex items-start justify-between gap-2">
                 <h2 className="font-comic-display text-xl font-black leading-tight text-zinc-950">
-                  {listing.title}
+                  <span>{listing.title}</span>
+                  {listing.customTag && (
+                    <span className="ml-1.5 font-sans text-xs font-medium text-zinc-400">
+                      ({listing.customTag})
+                    </span>
+                  )}
                 </h2>
                 <button
                   type="button"
@@ -301,7 +312,7 @@ export function TuCarroListingModal({
                     {listing.priceTagNote}
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-full border border-zinc-900 bg-zinc-100 px-2.5 py-0.5 text-[11px] font-bold text-zinc-800">
-                    Placa terminada en {listing.plateDigit} · {listing.plateCity}
+                    {listing.plateLabel ?? `Placa terminada en ${listing.plateDigit} · ${listing.plateCity}`}
                   </span>
                 </div>
               </div>
@@ -331,7 +342,7 @@ export function TuCarroListingModal({
                     className="flex w-full items-center justify-center gap-2 rounded-xl border-[2.5px] border-zinc-900 bg-[#2EC4B6] px-4 py-2.5 font-comic-display text-sm font-black text-zinc-950 shadow-[0_3px_0_#18181b] transition hover:-translate-y-0.5 hover:bg-[#5EEAD4] active:translate-y-0"
                   >
                     <ShoppingBag className="h-4 w-4" strokeWidth={2.5} />
-                    Comprar vehículo ahora
+                    {isMoto ? 'Comprar moto ahora' : 'Comprar vehículo ahora'}
                   </button>
                 ) : (
                   <div className="space-y-1.5">
@@ -423,10 +434,20 @@ export function TuCarroListingModal({
                   </div>
                 </div>
                 <div className="flex items-center gap-2 rounded-xl bg-zinc-50 p-2">
-                  <Car className="h-4 w-4 text-zinc-500" />
+                  {isMoto ? (
+                    <Bike className="h-4 w-4 text-zinc-500" />
+                  ) : (
+                    <Car className="h-4 w-4 text-zinc-500" />
+                  )}
                   <div>
-                    <p className="text-[10px] font-bold text-zinc-500">Tracción</p>
-                    <p className="font-black text-zinc-900">{listing.drivetrain} · {listing.doors}p</p>
+                    <p className="text-[10px] font-bold text-zinc-500">
+                      {isMoto ? 'Cilindraje / Tipo' : 'Tracción'}
+                    </p>
+                    <p className="font-black text-zinc-900">
+                      {isMoto
+                        ? `${listing.cc && listing.cc > 0 ? `${listing.cc} cc` : 'Eléctrica'} · ${listing.bikeStyle ?? 'Moto'}`
+                        : `${listing.drivetrain} · ${listing.doors}p`}
+                    </p>
                   </div>
                 </div>
                 <div className="flex items-center gap-2 rounded-xl bg-zinc-50 p-2">
@@ -457,7 +478,9 @@ export function TuCarroListingModal({
                 </span>
               </div>
               <div className="mt-3 rounded-xl border border-dashed border-zinc-300 bg-zinc-50 px-3 py-2 text-[11px]">
-                <span className="font-black text-zinc-700">BeamNG: </span>
+                <span className="font-black text-zinc-700">
+                  {listing.gameSource === 'GP Bikes' ? 'GP Bikes: ' : 'BeamNG: '}
+                </span>
                 <span className="font-mono text-zinc-600">{listing.carZipName}</span>
                 {listing.carSource === 'vanilla' && (
                   <span className="ml-1.5 rounded bg-amber-200 px-1.5 py-0.5 text-[10px] font-black text-zinc-900">
