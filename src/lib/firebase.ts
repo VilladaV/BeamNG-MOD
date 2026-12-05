@@ -6,6 +6,7 @@ import {
   setDoc,
   type Unsubscribe,
 } from 'firebase/firestore';
+import type { GarageVehicle } from '@/lib/tucarroMarket';
 
 export interface CloudPinCoord {
   x: number;
@@ -13,6 +14,14 @@ export interface CloudPinCoord {
 }
 
 export type CloudPinMap = Record<string, CloudPinCoord>;
+
+export interface CloudMarketplaceState {
+  balanceCop: number;
+  purchasedIds: string[];
+  favorites: string[];
+  garage: GarageVehicle[];
+  dayOffset: number;
+}
 
 const firebaseConfig = {
   apiKey: 'AIzaSyD_igqzrQz6k-fDiD8IQxueSfYHDipmRb0',
@@ -86,6 +95,55 @@ export function subscribeToSharedWorldPins(
 export async function saveSharedWorldPins(pins: CloudPinMap): Promise<void> {
   await setDoc(SHARED_PINS_DOC, {
     pins,
+    updatedAt: new Date().toISOString(),
+  });
+}
+
+const MARKETPLACE_STATE_DOC = doc(db, 'marketplace', 'userState');
+
+/**
+ * Subscribe in real time to the shared TuCarro BeamNG wallet, garage & favorites.
+ * Real-time `onSnapshot` ensures purchases made on PC or mobile sync immediately.
+ */
+export function subscribeToMarketplaceState(handlers: {
+  onRemoteState: (state: CloudMarketplaceState) => void;
+  onMissingRemote: () => CloudMarketplaceState;
+  onError: (err: Error) => void;
+}): Unsubscribe {
+  return onSnapshot(
+    MARKETPLACE_STATE_DOC,
+    (snapshot) => {
+      if (!snapshot.exists()) {
+        const seed = handlers.onMissingRemote();
+        void saveMarketplaceState(seed).catch((err: unknown) => {
+          handlers.onError(err instanceof Error ? err : new Error(String(err)));
+        });
+        return;
+      }
+      const d = snapshot.data() as Partial<CloudMarketplaceState> | undefined;
+      if (!d || typeof d.balanceCop !== 'number') return;
+      handlers.onRemoteState({
+        balanceCop: Math.max(0, Math.round(d.balanceCop)),
+        purchasedIds: Array.isArray(d.purchasedIds) ? d.purchasedIds.filter((x): x is string => typeof x === 'string') : [],
+        favorites: Array.isArray(d.favorites) ? d.favorites.filter((x): x is string => typeof x === 'string') : [],
+        garage: Array.isArray(d.garage) ? d.garage : [],
+        dayOffset: typeof d.dayOffset === 'number' && Number.isInteger(d.dayOffset) && d.dayOffset >= 0 ? d.dayOffset : 0,
+      });
+    },
+    (err) => {
+      handlers.onError(err);
+    }
+  );
+}
+
+/** Persist TuCarro BeamNG balance, garage, favorites & simulated day offset to Firestore. */
+export async function saveMarketplaceState(state: CloudMarketplaceState): Promise<void> {
+  await setDoc(MARKETPLACE_STATE_DOC, {
+    balanceCop: Math.max(0, Math.round(state.balanceCop)),
+    purchasedIds: state.purchasedIds.slice(0, 300),
+    favorites: state.favorites.slice(0, 300),
+    garage: state.garage.slice(0, 200),
+    dayOffset: Math.max(0, Math.min(3650, Math.round(state.dayOffset))),
     updatedAt: new Date().toISOString(),
   });
 }

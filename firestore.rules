@@ -12,6 +12,16 @@ service cloud.firestore {
     //   - pins: map (required, max 200 map entries of { x: number, y: number })
     //   - updatedAt: string (required, ISO-8601 UTC timestamp, 10..40 chars)
     //
+    // Collection: marketplace
+    // Document ID: userState
+    // Fields:
+    //   - balanceCop: number (required, 0..1000000000000)
+    //   - purchasedIds: list (required, max 300 listing IDs)
+    //   - favorites: list (required, max 300 listing IDs)
+    //   - garage: list (required, max 200 owned GarageVehicle maps)
+    //   - dayOffset: int (required, 0..3650)
+    //   - updatedAt: string (required, ISO-8601 UTC timestamp, 10..40 chars)
+    //
     // ===============================================================
 
     function hasRequiredFields(data, fields) {
@@ -37,11 +47,36 @@ service cloud.firestore {
         isValidIsoTimestamp(data.updatedAt);
     }
 
+    function isValidMarketplaceStateDoc(data) {
+      return hasRequiredFields(data, ['balanceCop', 'purchasedIds', 'favorites', 'garage', 'dayOffset', 'updatedAt']) &&
+        hasOnlyAllowedFields(data, ['balanceCop', 'purchasedIds', 'favorites', 'garage', 'dayOffset', 'updatedAt']) &&
+        (data.balanceCop is int || data.balanceCop is float) &&
+        data.balanceCop >= 0 &&
+        data.balanceCop <= 1000000000000 &&
+        data.purchasedIds is list &&
+        data.purchasedIds.size() <= 300 &&
+        data.favorites is list &&
+        data.favorites.size() <= 300 &&
+        data.garage is list &&
+        data.garage.size() <= 200 &&
+        data.dayOffset is int &&
+        data.dayOffset >= 0 &&
+        data.dayOffset <= 3650 &&
+        isValidIsoTimestamp(data.updatedAt);
+    }
+
     // Explicitly requested unauthenticated cross-device shared board for the
     // Cartoon World Map pin coordinates. Writes are strictly schema-validated.
     match /worldMap/sharedPins {
       allow get, list: if true;
       allow create, update: if isValidSharedPinsDoc(request.resource.data);
+      allow delete: if false;
+    }
+
+    // Shared TuCarro BeamNG simulated marketplace wallet & garage state
+    match /marketplace/userState {
+      allow get, list: if true;
+      allow create, update: if isValidMarketplaceStateDoc(request.resource.data);
       allow delete: if false;
     }
 
