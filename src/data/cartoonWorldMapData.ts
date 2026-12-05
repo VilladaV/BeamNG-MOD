@@ -555,7 +555,7 @@ export const DEFAULT_REAL_MAP_PINS: Record<string, DefaultWorldPin> = {
     "y": 22.35,
     "region": "Alemania"
   },
-  "three-passes-v093-small-modland-zip-439678": {
+  "three-passes-v094-small-modland-zip-bc5e06": {
     "x": 49.47,
     "y": 26.34,
     "region": "Suiza"
@@ -626,13 +626,18 @@ export const DEFAULT_REAL_MAP_PINS: Record<string, DefaultWorldPin> = {
     "region": "Rusia (Magadán)"
   },
   "mount-glorious-zip-0f9c4a": {
-    "x": 91.99,
-    "y": 71.05,
+    "x": 92.01,
+    "y": 70.34,
+    "region": "Australia"
+  },
+  "nebo-glorious-modland-zip-6b8d84": {
+    "x": 92.35,
+    "y": 72.77,
     "region": "Australia"
   },
   "mount-coottha-zip-c37462": {
-    "x": 92.61,
-    "y": 71.98,
+    "x": 92.52,
+    "y": 71.43,
     "region": "Australia"
   },
   "mountpanorama12htunim-zip-ea3cac": {
