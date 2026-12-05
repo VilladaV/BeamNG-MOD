@@ -51,7 +51,7 @@ npx -y firebase-tools@latest deploy --only firestore,hosting --project beamng-mo
 
 ## Flujo Gitflow
 
-- `main`: rama de producción etiquetada (`v1.0.0`, `v1.1.0`, `v1.2.0`, `v1.3.0`, `v1.4.0`, `v1.5.0`).
+- `main`: rama de producción etiquetada (`v1.0.0`, `v1.1.0`, `v1.2.0`, `v1.3.0`, `v1.4.0`, `v1.5.0`, `v1.6.0`).
 - `develop`: rama de integración continua.
-- `feature/*`: ramas por módulo (`feature/project-scaffold`, `feature/mods-data-pipeline`, `feature/cartoon-animated-header`, `feature/cars-pinterest-gallery`, `feature/maps-split-gallery`, `feature/cartoon-world-map`, `feature/firebase-cloud-deploy`, `feature/catalog-update-dec-2026`, `feature/vanilla-cars-and-tucarro`) integradas con `--no-ff`.
-- `release/*`: ramas de estabilización y preparación (`release/v1.0.0`, `release/v1.1.0`, `release/v1.2.0`, `release/v1.3.0`, `release/v1.4.0`, `release/v1.5.0`).
+- `feature/*`: ramas por módulo (`feature/project-scaffold`, `feature/mods-data-pipeline`, `feature/cartoon-animated-header`, `feature/cars-pinterest-gallery`, `feature/maps-split-gallery`, `feature/cartoon-world-map`, `feature/firebase-cloud-deploy`, `feature/catalog-update-dec-2026`, `feature/vanilla-cars-and-tucarro`, `feature/tucarro-ai-car-profiles`) integradas con `--no-ff`.
+- `release/*`: ramas de estabilización y preparación (`release/v1.0.0`, `release/v1.1.0`, `release/v1.2.0`, `release/v1.3.0`, `release/v1.4.0`, `release/v1.5.0`, `release/v1.6.0`).
