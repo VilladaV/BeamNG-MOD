@@ -2,7 +2,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   BadgeCheck,
-  CalendarClock,
   Car,
   ChevronLeft,
   ChevronRight,
@@ -11,8 +10,6 @@ import {
   Filter,
   Heart,
   MapPin,
-  Plus,
-  RotateCcw,
   Search,
   SlidersHorizontal,
   Sparkles,
@@ -366,11 +363,11 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
       .catch(() => setCloudStatus('offline'));
   }, []);
 
-  // Generate today's realistic Colombian/international market listings
+  // Generate today's realistic Colombian/international market listings (always real calendar date)
   const todayKey = useMemo(() => getTodayDateKey(), []);
   const { simDateLabel, listings: rawListings } = useMemo(
-    () => generateMarketListings(cars, todayKey, marketState.dayOffset),
-    [cars, todayKey, marketState.dayOffset]
+    () => generateMarketListings(cars, todayKey, 0),
+    [cars, todayKey]
   );
 
   const purchasedSet = useMemo(() => new Set(marketState.purchasedIds), [marketState.purchasedIds]);
@@ -582,17 +579,6 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
     setCustomFundsInput('');
     setWalletOpen(false);
     showToast(`💰 Saldo actualizado a ${formatCop(cleanNum)}.`);
-  };
-
-  const handleAdvanceDay = (delta: number) => {
-    const cur = stateRef.current;
-    const nextOffset = delta === 0 ? 0 : Math.max(0, cur.dayOffset + delta);
-    commitState({ ...cur, dayOffset: nextOffset });
-    showToast(
-      delta === 0
-        ? '📅 Volviste al mercado real de hoy.'
-        : `📅 Avanzaste +${delta} día${delta > 1 ? 's' : ''}: entraron autos nuevos y varios se vendieron.`
-    );
   };
 
   const garageTotalValue = useMemo(
@@ -1011,49 +997,12 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
             </div>
           </div>
 
-          {/* Secondary Strip: Simulated Market Date + Advance Day + Cloud Status */}
+          {/* Secondary Strip: Live Market Date + Cloud Status */}
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-zinc-900/15 pt-2 text-[11px] font-extrabold text-zinc-900">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1">
-                <Store className="h-3.5 w-3.5" />
-                Vitrina Colombia · {simDateLabel}
-                {marketState.dayOffset > 0 && (
-                  <span className="rounded-full bg-zinc-900 px-1.5 py-0.5 text-[10px] text-[#FFE600]">
-                    +{marketState.dayOffset}d
-                  </span>
-                )}
-              </span>
-
-              <div className="inline-flex items-center gap-1">
-                <button
-                  type="button"
-                  onClick={() => handleAdvanceDay(1)}
-                  title="Simula el paso de 1 día: salen carros vendidos y entran nuevos anuncios"
-                  className="inline-flex items-center gap-1 rounded-full border-[1.5px] border-zinc-900 bg-white px-2 py-0.5 text-[10px] font-black hover:bg-[#FEF08A]"
-                >
-                  <Plus className="h-3 w-3" />1 día
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleAdvanceDay(7)}
-                  title="Simula el paso de 1 semana completa en el mercado"
-                  className="inline-flex items-center gap-1 rounded-full border-[1.5px] border-zinc-900 bg-white px-2 py-0.5 text-[10px] font-black hover:bg-[#FEF08A]"
-                >
-                  <CalendarClock className="h-3 w-3" />+7d
-                </button>
-                {marketState.dayOffset > 0 && (
-                  <button
-                    type="button"
-                    onClick={() => handleAdvanceDay(0)}
-                    title="Volver a la fecha real de hoy"
-                    className="inline-flex items-center gap-0.5 rounded-full border-[1.5px] border-zinc-900 bg-rose-100 px-2 py-0.5 text-[10px] font-black text-rose-900 hover:bg-rose-200"
-                  >
-                    <RotateCcw className="h-2.5 w-2.5" />
-                    Hoy
-                  </button>
-                )}
-              </div>
-            </div>
+            <span className="inline-flex items-center gap-1">
+              <Store className="h-3.5 w-3.5" />
+              Vitrina Colombia · {simDateLabel}
+            </span>
 
             <span className="inline-flex items-center gap-1 rounded-full border border-zinc-900/30 bg-white/75 px-2 py-0.5 text-[10px] font-bold">
               {cloudStatus === 'offline' ? (
@@ -1222,7 +1171,7 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
                     No hay vehículos con esos filtros hoy
                   </p>
                   <p className="mt-1 text-xs font-semibold text-zinc-500">
-                    Prueba limpiando algún filtro o avanza +1 día para ver nuevas publicaciones.
+                    Prueba limpiando algún filtro para ver todos los vehículos disponibles hoy.
                   </p>
                   {hasActiveFilters && (
                     <button
