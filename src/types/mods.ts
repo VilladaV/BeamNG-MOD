@@ -1,4 +1,4 @@
-export type ModSource = 'mods' | 'repo';
+export type ModSource = 'mods' | 'repo' | 'vanilla';
 
 export type PinAspectRatio = 'tall' | 'medium' | 'wide' | 'square';
 
@@ -10,6 +10,8 @@ export interface CarModItem {
   brand: string;
   realCarQuery: string;
   realImageUrl: string;
+  galleryUrls?: string[];
+  yearRange?: [number, number];
   gamePreviewUrl?: string;
   category: 'auto' | 'camion';
   aspectRatio: PinAspectRatio;
