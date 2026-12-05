@@ -1,6 +1,49 @@
 export type ModSource = 'mods' | 'repo' | 'vanilla';
 
+export type MotoGameSource = 'GP Bikes' | 'BeamNG.drive';
+
+export type BikeStyle =
+  | 'Urbana / Calle'
+  | 'Naked'
+  | 'Deportiva'
+  | 'Superbike'
+  | 'Enduro / Cross'
+  | 'Adventure / Touring'
+  | 'Scooter'
+  | 'Clásica'
+  | 'Pista / GP'
+  | 'Eléctrica';
+
 export type PinAspectRatio = 'tall' | 'medium' | 'wide' | 'square';
+
+export interface MotoModItem {
+  id: string;
+  sourceName: string;
+  game: MotoGameSource;
+  displayName: string;
+  customTag?: string;
+  brand: string;
+  cc: number;
+  bikeStyle: BikeStyle;
+  yearRange: [number, number];
+  realImageUrl: string;
+  galleryUrls?: string[];
+  gamePreviewUrl?: string;
+  aspectRatio: PinAspectRatio;
+  aspectWidth: number;
+  aspectHeight: number;
+}
+
+export interface MotosCatalog {
+  generatedAt: string;
+  stats: {
+    totalMotos: number;
+    gpBikesMotos: number;
+    beamngMotos: number;
+    withCustomTag: number;
+  };
+  motos: MotoModItem[];
+}
 
 export interface CarModItem {
   id: string;

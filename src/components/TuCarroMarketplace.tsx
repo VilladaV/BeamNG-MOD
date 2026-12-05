@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   BadgeCheck,
+  Bike,
   Car,
   ChevronLeft,
   ChevronRight,
@@ -26,6 +27,7 @@ import {
 import {
   formatCop,
   generateMarketListings,
+  generateMotoListings,
   getTodayDateKey,
   type FuelType,
   type GarageVehicle,
@@ -33,15 +35,36 @@ import {
   type SellerType,
   type TransmissionType,
 } from '@/lib/tucarroMarket';
-import type { CarModItem } from '@/types/mods';
+import type { BikeStyle, CarModItem, MotoModItem } from '@/types/mods';
 
 const STORAGE_KEY = 'beamng-tucarro-state-v1';
 const DEFAULT_BALANCE_COP = 180_000_000;
 
+type MarketCategory = 'cars' | 'motos';
 type SortMode = 'relevant' | 'price_asc' | 'price_desc' | 'km_asc' | 'newest';
-type PriceBand = 'all' | 'under40' | '40to100' | '100to250' | '250to600' | 'over600';
+type PriceBand =
+  | 'all'
+  | 'under40'
+  | '40to100'
+  | '100to250'
+  | '250to600'
+  | 'over600'
+  | 'moto_under12'
+  | 'moto_12to30'
+  | 'moto_30to70'
+  | 'moto_70to150'
+  | 'moto_over150';
 type YearBand = 'all' | '2022plus' | '2016to2021' | '2006to2015' | 'classic';
-type KmBand = 'all' | 'zero' | 'under50k' | '50kto100k' | 'over100k';
+type KmBand =
+  | 'all'
+  | 'zero'
+  | 'under50k'
+  | '50kto100k'
+  | 'over100k'
+  | 'moto_under15k'
+  | 'moto_15kto40k'
+  | 'moto_over40k';
+type CcBand = 'all' | 'under160' | '161to350' | '351to750' | 'over750' | 'electric';
 
 function loadLocalMarketplaceState(): CloudMarketplaceState {
   if (typeof window !== 'undefined') {
@@ -238,12 +261,23 @@ function TuCarroCard({ listing, isFavorite, onToggleFavorite, onOpen }: TuCarroC
             {listing.isNewCar ? '0 km' : `${listing.mileageKm.toLocaleString('es-CO')} km`}
           </span>
           <span className="text-zinc-300">|</span>
-          <span className="truncate font-semibold text-zinc-500">{listing.transmission}</span>
+          <span className="truncate font-semibold text-zinc-500">
+            {listing.vehicleType === 'moto'
+              ? listing.cc && listing.cc > 0
+                ? `${listing.cc} cc`
+                : 'Eléctrica'
+              : listing.transmission}
+          </span>
         </p>
 
         {/* Vehicle Title */}
         <h3 className="mt-1.5 line-clamp-2 text-sm font-bold leading-snug text-zinc-900 group-hover:text-sky-700">
-          {listing.title}
+          <span>{listing.title}</span>
+          {listing.customTag && (
+            <span className="ml-1 text-[11px] font-medium text-zinc-400">
+              ({listing.customTag})
+            </span>
+          )}
         </h3>
 
         {/* Mini Legal + Tire Status Pills */}
@@ -259,6 +293,11 @@ function TuCarroCard({ listing, isFavorite, onToggleFavorite, onOpen }: TuCarroC
           <span className="inline-flex items-center gap-1 rounded-full border border-zinc-300 bg-zinc-50 px-2 py-0.5 text-zinc-700">
             🛞 {listing.tirePercent}%
           </span>
+          {listing.vehicleType === 'moto' && listing.driveChainPercent !== undefined && (
+            <span className="inline-flex items-center gap-1 rounded-full border border-zinc-300 bg-zinc-50 px-2 py-0.5 text-zinc-700">
+              ⛓️ {listing.driveChainPercent}%
+            </span>
+          )}
           {listing.sellerType === 'Concesionario' && (
             <span className="inline-flex items-center gap-0.5 rounded-full bg-sky-100 px-2 py-0.5 text-sky-900">
               <BadgeCheck className="h-3 w-3 text-sky-600" />
@@ -288,10 +327,11 @@ function TuCarroCard({ listing, isFavorite, onToggleFavorite, onOpen }: TuCarroC
 
 interface TuCarroMarketplaceProps {
   cars: CarModItem[];
+  motos: MotoModItem[];
   onClose: () => void;
 }
 
-export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
+export function TuCarroMarketplace({ cars, motos, onClose }: TuCarroMarketplaceProps) {
   const [marketState, setMarketState] = useState<CloudMarketplaceState>(loadLocalMarketplaceState);
   const stateRef = useRef<CloudMarketplaceState>(marketState);
   const [cloudStatus, setCloudStatus] = useState<'connecting' | 'synced' | 'saving' | 'offline'>(
@@ -299,6 +339,7 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
   );
 
   // View controls
+  const [category, setCategory] = useState<MarketCategory>('cars');
   const [activeSubView, setActiveSubView] = useState<'market' | 'garage' | 'favorites'>('market');
   const [selectedListingId, setSelectedListingId] = useState<string | null>(null);
   const [walletOpen, setWalletOpen] = useState(false);
@@ -311,6 +352,8 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
   const [sortBy, setSortBy] = useState<SortMode>('relevant');
   const [deptFilter, setDeptFilter] = useState<string>('all');
   const [brandFilter, setBrandFilter] = useState<string>('all');
+  const [bikeStyleFilter, setBikeStyleFilter] = useState<BikeStyle | 'all'>('all');
+  const [ccBand, setCcBand] = useState<CcBand>('all');
   const [priceBand, setPriceBand] = useState<PriceBand>('all');
   const [yearBand, setYearBand] = useState<YearBand>('all');
   const [kmBand, setKmBand] = useState<KmBand>('all');
@@ -365,18 +408,34 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
 
   // Generate today's realistic Colombian/international market listings (always real calendar date)
   const todayKey = useMemo(() => getTodayDateKey(), []);
-  const { simDateLabel, listings: rawListings } = useMemo(
+  const { simDateLabel, listings: rawCarListings } = useMemo(
     () => generateMarketListings(cars, todayKey, 0),
     [cars, todayKey]
+  );
+  const { listings: rawMotoListings } = useMemo(
+    () => generateMotoListings(motos, todayKey, 0),
+    [motos, todayKey]
+  );
+
+  const allRawListings = useMemo(
+    () => [...rawCarListings, ...rawMotoListings],
+    [rawCarListings, rawMotoListings]
   );
 
   const purchasedSet = useMemo(() => new Set(marketState.purchasedIds), [marketState.purchasedIds]);
   const favoriteSet = useMemo(() => new Set(marketState.favorites), [marketState.favorites]);
 
-  const availableListings = useMemo(
-    () => rawListings.filter((item) => !purchasedSet.has(item.id)),
-    [rawListings, purchasedSet]
+  const availableCarListings = useMemo(
+    () => rawCarListings.filter((item) => !purchasedSet.has(item.id)),
+    [rawCarListings, purchasedSet]
   );
+  const availableMotoListings = useMemo(
+    () => rawMotoListings.filter((item) => !purchasedSet.has(item.id)),
+    [rawMotoListings, purchasedSet]
+  );
+
+  const availableListings =
+    category === 'motos' ? availableMotoListings : availableCarListings;
 
   // Facet counts for sidebar
   const departmentCounts = useMemo(() => {
@@ -395,16 +454,36 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
     return [...map.entries()].sort((a, b) => b[1] - a[1]);
   }, [availableListings]);
 
+  const bikeStyleCounts = useMemo(() => {
+    if (category !== 'motos') return [];
+    const map = new Map<BikeStyle, number>();
+    for (const l of availableMotoListings) {
+      if (l.bikeStyle) {
+        map.set(l.bikeStyle, (map.get(l.bikeStyle) ?? 0) + 1);
+      }
+    }
+    return [...map.entries()].sort((a, b) => b[1] - a[1]);
+  }, [availableMotoListings, category]);
+
   const filteredListings = useMemo(() => {
     const q = search.trim().toLowerCase();
     const base =
       activeSubView === 'favorites'
-        ? availableListings.filter((l) => favoriteSet.has(l.id))
+        ? [...availableCarListings, ...availableMotoListings].filter((l) => favoriteSet.has(l.id))
         : availableListings;
 
     const list = base.filter((l) => {
       if (deptFilter !== 'all' && l.department !== deptFilter) return false;
       if (brandFilter !== 'all' && l.brand !== brandFilter) return false;
+      if (category === 'motos' && bikeStyleFilter !== 'all' && l.bikeStyle !== bikeStyleFilter) return false;
+      if (category === 'motos' && ccBand !== 'all') {
+        const cc = l.cc ?? 0;
+        if (ccBand === 'electric' && cc !== 0) return false;
+        if (ccBand === 'under160' && (cc === 0 || cc > 160)) return false;
+        if (ccBand === '161to350' && (cc <= 160 || cc > 350)) return false;
+        if (ccBand === '351to750' && (cc <= 350 || cc > 750)) return false;
+        if (ccBand === 'over750' && cc <= 750) return false;
+      }
       if (transFilter !== 'all' && l.transmission !== transFilter) return false;
       if (fuelFilter !== 'all' && l.fuel !== fuelFilter) return false;
       if (sellerFilter !== 'all' && l.sellerType !== sellerFilter) return false;
@@ -421,6 +500,11 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
       if (priceBand === '100to250' && (l.priceCop < 100_000_000 || l.priceCop > 250_000_000)) return false;
       if (priceBand === '250to600' && (l.priceCop < 250_000_000 || l.priceCop > 600_000_000)) return false;
       if (priceBand === 'over600' && l.priceCop < 600_000_000) return false;
+      if (priceBand === 'moto_under12' && l.priceCop > 12_000_000) return false;
+      if (priceBand === 'moto_12to30' && (l.priceCop < 12_000_000 || l.priceCop > 30_000_000)) return false;
+      if (priceBand === 'moto_30to70' && (l.priceCop < 30_000_000 || l.priceCop > 70_000_000)) return false;
+      if (priceBand === 'moto_70to150' && (l.priceCop < 70_000_000 || l.priceCop > 150_000_000)) return false;
+      if (priceBand === 'moto_over150' && l.priceCop < 150_000_000) return false;
 
       if (yearBand === '2022plus' && l.year < 2022) return false;
       if (yearBand === '2016to2021' && (l.year < 2016 || l.year > 2021)) return false;
@@ -431,11 +515,16 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
       if (kmBand === 'under50k' && l.mileageKm > 50_000) return false;
       if (kmBand === '50kto100k' && (l.mileageKm < 50_000 || l.mileageKm > 100_000)) return false;
       if (kmBand === 'over100k' && l.mileageKm <= 100_000) return false;
+      if (kmBand === 'moto_under15k' && l.mileageKm > 15_000) return false;
+      if (kmBand === 'moto_15kto40k' && (l.mileageKm < 15_000 || l.mileageKm > 40_000)) return false;
+      if (kmBand === 'moto_over40k' && l.mileageKm <= 40_000) return false;
 
       if (!q) return true;
       return (
         l.title.toLowerCase().includes(q) ||
         l.displayName.toLowerCase().includes(q) ||
+        (l.customTag?.toLowerCase().includes(q) ?? false) ||
+        (l.bikeStyle?.toLowerCase().includes(q) ?? false) ||
         l.brand.toLowerCase().includes(q) ||
         l.locationLabel.toLowerCase().includes(q) ||
         l.department.toLowerCase().includes(q) ||
@@ -451,8 +540,13 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
     return list;
   }, [
     activeSubView,
+    availableCarListings,
     availableListings,
+    availableMotoListings,
+    bikeStyleFilter,
     brandFilter,
+    category,
+    ccBand,
     deptFilter,
     favoriteSet,
     fuelFilter,
@@ -468,13 +562,15 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
   ]);
 
   const selectedListing = useMemo(
-    () => rawListings.find((l) => l.id === selectedListingId) ?? null,
-    [rawListings, selectedListingId]
+    () => allRawListings.find((l) => l.id === selectedListingId) ?? null,
+    [allRawListings, selectedListingId]
   );
 
   const hasActiveFilters =
     deptFilter !== 'all' ||
     brandFilter !== 'all' ||
+    bikeStyleFilter !== 'all' ||
+    ccBand !== 'all' ||
     priceBand !== 'all' ||
     yearBand !== 'all' ||
     kmBand !== 'all' ||
@@ -489,6 +585,8 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
     setSearch('');
     setDeptFilter('all');
     setBrandFilter('all');
+    setBikeStyleFilter('all');
+    setCcBand('all');
     setPriceBand('all');
     setYearBand('all');
     setKmBand('all');
@@ -497,6 +595,20 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
     setSellerFilter('all');
     setOnlyPapersOk(false);
     setOnlyPriceDrops(false);
+  };
+
+  const handleCategorySwitch = (nextCat: MarketCategory) => {
+    if (nextCat !== category) {
+      setCategory(nextCat);
+      setBrandFilter('all');
+      setBikeStyleFilter('all');
+      setCcBand('all');
+      setPriceBand('all');
+      setKmBand('all');
+      setTransFilter('all');
+      setFuelFilter('all');
+    }
+    setActiveSubView('market');
   };
 
   const handleToggleFavorite = useCallback(
@@ -517,20 +629,28 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
       if (cur.balanceCop < listing.priceCop || cur.purchasedIds.includes(listing.id)) return;
       const garageItem: GarageVehicle = {
         listingId: listing.id,
+        vehicleType: listing.vehicleType,
+        gameSource: listing.gameSource ?? 'BeamNG.drive',
         carId: listing.carId,
         carZipName: listing.carZipName,
         displayName: listing.displayName,
+        ...(listing.customTag ? { customTag: listing.customTag } : {}),
         title: listing.title,
         brand: listing.brand,
         year: listing.year,
         mileageKm: listing.mileageKm,
+        ...(listing.cc !== undefined ? { cc: listing.cc } : {}),
         paidCop: listing.priceCop,
-        resaleEstimateCop: Math.round((listing.priceCop * 0.92) / 500_000) * 500_000,
+        resaleEstimateCop:
+          listing.vehicleType === 'moto' && listing.priceCop < 15_000_000
+            ? Math.round((listing.priceCop * 0.92) / 200_000) * 200_000
+            : Math.round((listing.priceCop * 0.92) / 500_000) * 500_000,
         purchasedAt: simDateLabel,
         photo: listing.photos[0] ?? listing.gamePreviewUrl ?? '',
         locationLabel: listing.locationLabel,
         color: listing.color,
         plateDigit: listing.plateDigit,
+        ...(listing.plateLabel ? { plateLabel: listing.plateLabel } : {}),
         soatLabel: listing.soat.label,
         tecnoLabel: listing.tecno.label,
         tireCondition: listing.tireCondition,
@@ -630,15 +750,23 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
           Precio (COP)
         </p>
         <div className="space-y-1 text-xs">
-          {(
-            [
-              ['all', 'Todos los precios'],
-              ['under40', 'Hasta $ 40 millones'],
-              ['40to100', '$ 40M a $ 100 millones'],
-              ['100to250', '$ 100M a $ 250 millones'],
-              ['250to600', '$ 250M a $ 600 millones'],
-              ['over600', 'Más de $ 600 millones'],
-            ] as Array<[PriceBand, string]>
+          {(category === 'motos'
+            ? ([
+                ['all', 'Todos los precios'],
+                ['moto_under12', 'Hasta $ 12 millones'],
+                ['moto_12to30', '$ 12M a $ 30 millones'],
+                ['moto_30to70', '$ 30M a $ 70 millones'],
+                ['moto_70to150', '$ 70M a $ 150 millones'],
+                ['moto_over150', 'Más de $ 150 millones'],
+              ] as Array<[PriceBand, string]>)
+            : ([
+                ['all', 'Todos los precios'],
+                ['under40', 'Hasta $ 40 millones'],
+                ['40to100', '$ 40M a $ 100 millones'],
+                ['100to250', '$ 100M a $ 250 millones'],
+                ['250to600', '$ 250M a $ 600 millones'],
+                ['over600', 'Más de $ 600 millones'],
+              ] as Array<[PriceBand, string]>)
           ).map(([key, label]) => (
             <button
               key={key}
@@ -655,6 +783,66 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
           ))}
         </div>
       </div>
+
+      {/* Moto-specific Cilindraje & Estilo */}
+      {category === 'motos' && (
+        <div className="rounded-2xl border-2 border-zinc-900 bg-white p-3 shadow-[0_3px_0_#18181b]">
+          <p className="mb-2 font-comic-display text-xs font-black uppercase tracking-wide text-zinc-900">
+            Cilindraje (cc)
+          </p>
+          <div className="space-y-1 text-xs">
+            {(
+              [
+                ['all', 'Todos los cilindrajes'],
+                ['under160', 'Hasta 160 cc'],
+                ['161to350', '161 a 350 cc'],
+                ['351to750', '351 a 750 cc'],
+                ['over750', 'Más de 750 cc'],
+                ['electric', 'Eléctricas'],
+              ] as Array<[CcBand, string]>
+            ).map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setCcBand(key)}
+                className={`block w-full rounded-lg px-2 py-1 text-left font-bold ${
+                  ccBand === key ? 'bg-[#FFE600] text-zinc-950' : 'text-zinc-600 hover:bg-zinc-100'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <p className="mt-3 mb-2 font-comic-display text-xs font-black uppercase tracking-wide text-zinc-900">
+            Tipo de moto
+          </p>
+          <div className="max-h-44 space-y-1 overflow-y-auto text-xs">
+            <button
+              type="button"
+              onClick={() => setBikeStyleFilter('all')}
+              className={`flex w-full items-center justify-between rounded-lg px-2 py-1 font-bold ${
+                bikeStyleFilter === 'all' ? 'bg-[#FFE600] text-zinc-950' : 'text-zinc-600 hover:bg-zinc-100'
+              }`}
+            >
+              <span>Todos los estilos</span>
+            </button>
+            {bikeStyleCounts.map(([style, count]) => (
+              <button
+                key={style}
+                type="button"
+                onClick={() => setBikeStyleFilter(style)}
+                className={`flex w-full items-center justify-between rounded-lg px-2 py-1 font-bold ${
+                  bikeStyleFilter === style ? 'bg-[#FFE600] text-zinc-950' : 'text-zinc-600 hover:bg-zinc-100'
+                }`}
+              >
+                <span className="truncate">{style}</span>
+                <span className="text-[10px] text-zinc-500">({count})</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Ubicación */}
       <div className="rounded-2xl border-2 border-zinc-900 bg-white p-3 shadow-[0_3px_0_#18181b]">
@@ -751,14 +939,21 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
           Kilometraje
         </p>
         <div className="space-y-1 text-xs">
-          {(
-            [
-              ['all', 'Cualquier km'],
-              ['zero', '0 km (Nuevos)'],
-              ['under50k', 'Hasta 50.000 km'],
-              ['50kto100k', '50.000 a 100.000 km'],
-              ['over100k', 'Más de 100.000 km'],
-            ] as Array<[KmBand, string]>
+          {(category === 'motos'
+            ? ([
+                ['all', 'Cualquier km'],
+                ['zero', '0 km (Nuevas)'],
+                ['moto_under15k', 'Hasta 15.000 km'],
+                ['moto_15kto40k', '15.000 a 40.000 km'],
+                ['moto_over40k', 'Más de 40.000 km'],
+              ] as Array<[KmBand, string]>)
+            : ([
+                ['all', 'Cualquier km'],
+                ['zero', '0 km (Nuevos)'],
+                ['under50k', 'Hasta 50.000 km'],
+                ['50kto100k', '50.000 a 100.000 km'],
+                ['over100k', 'Más de 100.000 km'],
+              ] as Array<[KmBand, string]>)
           ).map(([key, label]) => (
             <button
               key={key}
@@ -876,7 +1071,11 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
                     setSearch(e.target.value);
                     if (activeSubView === 'garage') setActiveSubView('market');
                   }}
-                  placeholder="Buscar carros, marcas, modelos, ciudades..."
+                  placeholder={
+                    category === 'motos'
+                      ? 'Buscar motos, marcas, cilindraje, estilo...'
+                      : 'Buscar carros, marcas, modelos, ciudades...'
+                  }
                   className="w-full rounded-xl border-2 border-zinc-900 bg-white py-2 pr-3 pl-9 text-xs font-bold text-zinc-900 shadow-[0_2px_0_#18181b] placeholder:text-zinc-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] sm:text-sm"
                 />
               </div>
@@ -997,12 +1196,55 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
             </div>
           </div>
 
-          {/* Secondary Strip: Live Market Date + Cloud Status */}
+          {/* Secondary Strip: TuCarro Categories (Carros | Motos) + Live Date + Cloud Status */}
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-zinc-900/15 pt-2 text-[11px] font-extrabold text-zinc-900">
-            <span className="inline-flex items-center gap-1">
-              <Store className="h-3.5 w-3.5" />
-              Vitrina Colombia · {simDateLabel}
-            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <div
+                role="tablist"
+                aria-label="Categorías de TuCarro"
+                className="inline-flex items-center gap-1.5"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={category === 'cars' && activeSubView === 'market'}
+                  onClick={() => handleCategorySwitch('cars')}
+                  className={`inline-flex items-center gap-1 rounded-full border-2 border-zinc-900 px-3 py-0.5 text-[11px] font-black transition ${
+                    category === 'cars' && activeSubView !== 'garage'
+                      ? 'bg-zinc-950 text-[#FFE600] shadow-[0_2px_0_#18181b]'
+                      : 'bg-white/90 text-zinc-900 hover:bg-white'
+                  }`}
+                >
+                  <Car className="h-3.5 w-3.5" />
+                  Carros y Camionetas
+                  <span className="ml-0.5 rounded-full bg-white/20 px-1.5 text-[10px]">
+                    {availableCarListings.length}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={category === 'motos' && activeSubView === 'market'}
+                  onClick={() => handleCategorySwitch('motos')}
+                  className={`inline-flex items-center gap-1 rounded-full border-2 border-zinc-900 px-3 py-0.5 text-[11px] font-black transition ${
+                    category === 'motos' && activeSubView !== 'garage'
+                      ? 'bg-zinc-950 text-[#FFE600] shadow-[0_2px_0_#18181b]'
+                      : 'bg-white/90 text-zinc-900 hover:bg-white'
+                  }`}
+                >
+                  <Bike className="h-3.5 w-3.5" />
+                  Motos
+                  <span className="ml-0.5 rounded-full bg-white/20 px-1.5 text-[10px]">
+                    {availableMotoListings.length}
+                  </span>
+                </button>
+              </div>
+
+              <span className="hidden items-center gap-1 text-zinc-800 sm:inline-flex">
+                <Store className="h-3.5 w-3.5" />
+                Vitrina Colombia · {simDateLabel}
+              </span>
+            </div>
 
             <span className="inline-flex items-center gap-1 rounded-full border border-zinc-900/30 bg-white/75 px-2 py-0.5 text-[10px] font-bold">
               {cloudStatus === 'offline' ? (
@@ -1082,13 +1324,22 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
                       <span className="absolute top-2 left-2 rounded-full border border-zinc-900 bg-emerald-300 px-2.5 py-0.5 text-[10px] font-black text-zinc-950">
                         Comprado el {v.purchasedAt}
                       </span>
+                      <span className="absolute top-2 right-2 rounded-full border border-zinc-900 bg-white/95 px-2 py-0.5 text-[10px] font-black text-zinc-950">
+                        {v.vehicleType === 'moto' ? '🏍️ Moto' : '🚗 Auto'}
+                      </span>
                     </div>
                     <div className="flex flex-1 flex-col p-3.5">
                       <h3 className="font-comic-display text-base font-black text-zinc-950">
-                        {v.title}
+                        <span>{v.title}</span>
+                        {v.customTag && (
+                          <span className="ml-1 font-sans text-[11px] font-medium text-zinc-400">
+                            ({v.customTag})
+                          </span>
+                        )}
                       </h3>
                       <p className="mt-0.5 text-xs font-bold text-zinc-600">
-                        {v.year} · {v.mileageKm.toLocaleString('es-CO')} km · {v.color} · Placa *{v.plateDigit}
+                        {v.year} · {v.mileageKm.toLocaleString('es-CO')} km · {v.color} ·{' '}
+                        {v.plateLabel ?? `Placa *${v.plateDigit}`}
                       </p>
                       <p className="mt-2 text-xs text-zinc-700">
                         <span className="font-black">Pagaste:</span> {formatCop(v.paidCop)}
@@ -1098,7 +1349,8 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
                       </p>
                       <p className="mt-0.5 text-[11px] text-zinc-600">{v.tireCondition}</p>
                       <p className="mt-1.5 truncate font-mono text-[10px] text-zinc-500">
-                        BeamNG: {v.carZipName}
+                        {v.gameSource === 'GP Bikes' ? 'GP Bikes: ' : 'BeamNG: '}
+                        {v.carZipName}
                       </p>
                       <button
                         type="button"
@@ -1127,11 +1379,21 @@ export function TuCarroMarketplace({ cars, onClose }: TuCarroMarketplaceProps) {
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border-2 border-zinc-900 bg-white px-4 py-2.5 shadow-[0_3px_0_#18181b]">
                 <div>
                   <p className="text-[11px] font-bold text-zinc-500">
-                    Carros y Camionetas {activeSubView === 'favorites' ? '> Tus Favoritos' : '> Colombia'}
+                    {activeSubView === 'favorites'
+                      ? 'Vehículos > Tus Favoritos'
+                      : category === 'motos'
+                        ? 'Motos > Colombia'
+                        : 'Carros y Camionetas > Colombia'}
                   </p>
                   <h1 className="font-comic-display text-base font-black text-zinc-950 sm:text-lg">
                     {filteredListings.length}{' '}
-                    {filteredListings.length === 1 ? 'vehículo disponible' : 'vehículos disponibles'}
+                    {category === 'motos' && activeSubView !== 'favorites'
+                      ? filteredListings.length === 1
+                        ? 'moto disponible'
+                        : 'motos disponibles'
+                      : filteredListings.length === 1
+                        ? 'vehículo disponible'
+                        : 'vehículos disponibles'}
                   </h1>
                 </div>
 
