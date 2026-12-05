@@ -1,8 +1,13 @@
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useMemo, useState } from 'react';
+import { Tag } from 'lucide-react';
 import { CartoonHeader, type GallerySection } from '@/components/CartoonHeader';
 import { CarsMasonryGallery } from '@/components/CarsMasonryGallery';
 import { MapsMasonryGallery } from '@/components/MapsMasonryGallery';
 import { modsCatalog } from '@/data/catalog';
+
+const TuCarroMarketplace = lazy(() =>
+  import('@/components/TuCarroMarketplace').then((m) => ({ default: m.TuCarroMarketplace }))
+);
 
 function normalizeText(value: string): string {
   return value.trim().toLowerCase();
@@ -11,6 +16,7 @@ function normalizeText(value: string): string {
 export default function App() {
   const [activeTab, setActiveTab] = useState<GallerySection>('cars');
   const [searchQuery, setSearchQuery] = useState('');
+  const [isTuCarroOpen, setIsTuCarroOpen] = useState(false);
 
   const normalizedQuery = normalizeText(searchQuery);
 
@@ -35,6 +41,25 @@ export default function App() {
         map.zipName.toLowerCase().includes(normalizedQuery)
     );
   }, [normalizedQuery]);
+
+  if (isTuCarroOpen) {
+    return (
+      <Suspense
+        fallback={
+          <div className="flex min-h-screen items-center justify-center bg-[#FFE600]">
+            <div className="rounded-2xl border-[3px] border-zinc-900 bg-white px-6 py-4 font-comic-display text-base font-black text-zinc-950 shadow-[0_5px_0_#18181b]">
+              Cargando TuCarro BeamNG...
+            </div>
+          </div>
+        }
+      >
+        <TuCarroMarketplace
+          cars={modsCatalog.cars}
+          onClose={() => setIsTuCarroOpen(false)}
+        />
+      </Suspense>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-[#fbfaf8] text-zinc-900">
@@ -73,6 +98,18 @@ export default function App() {
           />
         </div>
       </main>
+
+      {/* Discreet hidden corner trigger for testing TuCarro Marketplace */}
+      <button
+        type="button"
+        onClick={() => setIsTuCarroOpen(true)}
+        aria-label="Abrir mercado simulado TuCarro"
+        title="TuCarro BeamNG (Beta)"
+        className="group fixed right-3 bottom-3 z-40 flex h-8 w-8 items-center justify-center rounded-full border border-zinc-400/50 bg-white/70 text-zinc-500 opacity-30 shadow-xs backdrop-blur-xs transition-all duration-200 hover:w-auto hover:gap-1.5 hover:border-zinc-900 hover:bg-[#FFE600] hover:px-3 hover:text-zinc-950 hover:opacity-100 hover:shadow-[0_3px_0_#18181b] focus:opacity-100"
+      >
+        <Tag className="h-3.5 w-3.5 shrink-0" strokeWidth={2.5} />
+        <span className="hidden text-[11px] font-black group-hover:inline">TuCarro</span>
+      </button>
     </div>
   );
 }
