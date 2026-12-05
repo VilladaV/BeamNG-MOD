@@ -153,7 +153,12 @@ function TuCarroCard({ listing, isFavorite, onToggleFavorite, onOpen }: TuCarroC
               EXÓTICO
             </span>
           )}
-          {listing.isFeatured && listing.tier !== 'exotico' && (
+          {listing.tier === 'coleccion' && (
+            <span className="inline-flex items-center gap-0.5 rounded-full border-[1.5px] border-zinc-900 bg-[#A78BFA] px-2 py-0.5 text-[10px] font-black text-white shadow-[0_1.5px_0_#18181b]">
+              COLECCIÓN
+            </span>
+          )}
+          {listing.isFeatured && listing.tier !== 'exotico' && listing.tier !== 'coleccion' && (
             <span className="rounded-full border-[1.5px] border-zinc-900 bg-[#FFE600] px-2 py-0.5 text-[10px] font-black text-zinc-950 shadow-[0_1.5px_0_#18181b]">
               DESTACADO
             </span>
@@ -266,12 +271,12 @@ function TuCarroCard({ listing, isFavorite, onToggleFavorite, onOpen }: TuCarroC
         </div>
 
         {/* Location & Days on Market Footer */}
-        <div className="mt-auto flex items-center justify-between gap-2 border-t border-zinc-100 pt-2.5 text-[11px] font-medium text-zinc-500">
+        <div className="mt-3 flex items-center justify-between gap-2 border-t border-zinc-200 pt-2 text-[11px] font-semibold text-zinc-700">
           <span className="flex min-w-0 items-center gap-1 truncate">
-            <MapPin className="h-3 w-3 shrink-0 text-zinc-400" />
+            <MapPin className="h-3 w-3 shrink-0 text-zinc-500" />
             <span className="truncate">{listing.locationLabel}</span>
           </span>
-          <span className="shrink-0 text-[10px] font-bold text-zinc-400">
+          <span className="shrink-0 text-[10px] font-extrabold text-zinc-600">
             {listing.daysOnMarket === 0
               ? 'Hoy'
               : listing.daysOnMarket === 1
