@@ -1,12 +1,13 @@
 import { useRef, useState } from 'react';
-import { CarFront, Map as MapIcon, Search, X } from 'lucide-react';
+import { Bike, CarFront, Map as MapIcon, Search, X } from 'lucide-react';
 
-export type GallerySection = 'cars' | 'maps';
+export type GallerySection = 'cars' | 'motos' | 'maps';
 
 interface CartoonHeaderProps {
   activeTab: GallerySection;
   onTabChange: (tab: GallerySection) => void;
   totalCars: number;
+  totalMotos: number;
   totalMaps: number;
   searchQuery: string;
   onSearchChange: (query: string) => void;
@@ -38,6 +39,7 @@ export function CartoonHeader({
   activeTab,
   onTabChange,
   totalCars,
+  totalMotos,
   totalMaps,
   searchQuery,
   onSearchChange,
@@ -146,6 +148,26 @@ export function CartoonHeader({
             </button>
 
             <button
+              id="tab-motos"
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'motos'}
+              aria-controls="panel-motos"
+              onClick={() => onTabChange('motos')}
+              className={`cartoon-pill font-comic-display inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm sm:text-base font-bold cursor-pointer ${
+                activeTab === 'motos'
+                  ? 'bg-[#FB7185] text-zinc-950'
+                  : 'bg-white text-zinc-800 hover:bg-rose-50'
+              }`}
+            >
+              <Bike className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>Motos</span>
+              <span className="rounded-full bg-zinc-950/10 px-2 py-0.5 text-xs font-extrabold tabular-nums">
+                {totalMotos}
+              </span>
+            </button>
+
+            <button
               id="tab-maps"
               type="button"
               role="tab"
@@ -190,7 +212,13 @@ export function CartoonHeader({
                     setSearchOpen(false);
                   }
                 }}
-                placeholder={activeTab === 'cars' ? 'Filtrar autos o .zip...' : 'Filtrar mapas o lugar...'}
+                placeholder={
+                  activeTab === 'cars'
+                    ? 'Filtrar autos o .zip...'
+                    : activeTab === 'motos'
+                      ? 'Filtrar motos, marca o estilo...'
+                      : 'Filtrar mapas o lugar...'
+                }
                 aria-label="Filtrar mods por nombre o archivo"
                 className="w-40 sm:w-52 bg-transparent text-sm font-medium text-zinc-900 placeholder:text-zinc-400 focus:outline-none"
               />
