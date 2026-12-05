@@ -10,6 +10,7 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageStat
 
 MODS_ROOT = Path(r"C:\Users\johan\AppData\Local\BeamNG\BeamNG.drive\current\mods")
+VANILLA_VEHICLES_DIR = Path(r"E:\SteamLibrary\steamapps\common\BeamNG.drive\content\vehicles")
 PROJECT_ROOT = Path(r"C:\Users\johan\orca\workspaces\GlobalBerrs\BeamNG")
 OUT_JSON = PROJECT_ROOT / "src" / "data" / "modsCatalog.json"
 MAPS_THUMB_DIR = PROJECT_ROOT / "public" / "thumbnails" / "maps"
@@ -85,7 +86,6 @@ SKIP_CAR_ZIPS = {
     "m6f13.zip",
     "dino_defender_110_v0.8.zip",
     "volkswagen id.3_modland.zip",
-    "ford fusion 2017.zip",
 }
 
 SKIP_MAP_ZIPS = {
@@ -211,6 +211,7 @@ LORE_AND_EXACT_CAR_MAP = {
     "frosteezyspeed3_release.zip": ("Mazda3", "Mazdaspeed3 (BK)"),
     "frs200.zip": ("Ford RS200", "Ford RS200"),
     "fsw_vela.zip": ("Mazda MX-5 (ND)", "Procyon Vela (Mazda MX-5 ND)"),
+    "ford fusion 2017.zip": ("Ford Fusion (Americas)", "2017 Ford Fusion"),
     "fusion17_2017_v1.2_modland.zip": ("Ford Fusion (Americas)", "2017 Ford Fusion"),
     "g30_540i_.zip": ("BMW 5 Series (G30)", "BMW 540i (G30)"),
     "g_class_modland.zip": ("Mercedes-Benz G-Class", "Mercedes-Benz G-Class"),
@@ -641,6 +642,48 @@ TRUCK_ZIPS = {
     "gmc_topkick_kodiak_v1.0_by_tonymodz.zip",
 }
 
+# Official BeamNG.drive base-game (vanilla) vehicles:
+# zip_stem -> (displayName with real counterpart, brand, wiki_query, category, [min_yr, max_yr])
+VANILLA_OFFICIAL_CARS: dict[str, tuple[str, str, str, str, tuple[int, int]]] = {
+    "autobello": ("Autobello Piccolina (Fiat 600)", "Autobello", "Fiat 600", "auto", (1957, 1973)),
+    "midtruck": ("Autobello Stambecco (Steyr-Puch Pinzgauer)", "Autobello", "Steyr-Puch Pinzgauer", "camion", (1971, 2007)),
+    "bastion": ("Bruckell Bastion (Dodge Charger LD)", "Bruckell", "Dodge Charger (LD)", "auto", (2016, 2022)),
+    "legran": ("Bruckell LeGran (Oldsmobile Cutlass Ciera)", "Bruckell", "Oldsmobile Cutlass Ciera", "auto", (1984, 1988)),
+    "moonhawk": ("Bruckell Moonhawk (Chevrolet Monte Carlo)", "Bruckell", "Chevrolet Monte Carlo", "auto", (1973, 1978)),
+    "nine": ("Bruckell Nine (1933 Ford Model 40)", "Bruckell", "1932 Ford", "auto", (1933, 1934)),
+    "burnside": ("Burnside Special (DeSoto Firedome)", "Burnside", "DeSoto Firedome", "auto", (1952, 1954)),
+    "vivace": ("Cherrier Vivace / Tograc (Peugeot 208)", "Cherrier", "Peugeot 208", "auto", (2020, 2024)),
+    "percheron": ("Cherrier Percheron (Renault Magnum)", "Cherrier", "Renault Magnum", "camion", (2000, 2004)),
+    "bolide": ("Civetta Bolide (Ferrari 308 GTB)", "Civetta", "Ferrari 308 GTB/GTS", "auto", (1981, 1988)),
+    "scintilla": ("Civetta Scintilla (Ferrari SF90 Stradale)", "Civetta", "Ferrari SF90 Stradale", "auto", (2020, 2023)),
+    "etk800": ("ETK 800-Series (BMW 3 Series F31)", "ETK", "BMW 3 Series (F30)", "auto", (2013, 2018)),
+    "etkc": ("ETK K-Series (BMW Z4 E89)", "ETK", "BMW Z4 (E89)", "auto", (2015, 2021)),
+    "etki": ("ETK I-Series (Mercedes-Benz 190E W201)", "ETK", "Mercedes-Benz W201", "auto", (1985, 1993)),
+    "barstow": ("Gavril Barstow (1969 Ford Mustang)", "Gavril", "Ford Mustang (first generation)", "auto", (1969, 1971)),
+    "bluebuck": ("Gavril Bluebuck (1963 Chevrolet Impala)", "Gavril", "Chevrolet Impala (third generation)", "auto", (1962, 1963)),
+    "pickup": ("Gavril D-Series (Chevrolet C/K GMT400)", "Gavril", "Chevrolet C/K (fourth generation)", "auto", (1988, 2003)),
+    "fullsize": ("Gavril Grand Marshal (Ford Crown Victoria)", "Gavril", "Ford Crown Victoria", "auto", (1990, 1997)),
+    "van": ("Gavril H-Series (Ford E-Series Van)", "Gavril", "Ford E-Series", "auto", (1992, 2008)),
+    "md_series": ("Gavril MD-Series (Ford F-650)", "Gavril", "Ford F-650", "camion", (1988, 2005)),
+    "roamer": ("Gavril Roamer (Ford Explorer / Tahoe)", "Gavril", "Ford Explorer (second generation)", "auto", (1992, 2001)),
+    "us_semi": ("Gavril T-Series (Kenworth W900)", "Gavril", "Kenworth W900", "camion", (1971, 1986)),
+    "utv": ("Hirochi Aurata (Can-Am Maverick X3)", "Hirochi", "Can-Am Maverick", "auto", (2016, 2022)),
+    "sbr": ("Hirochi SBR4 (Audi R8)", "Hirochi", "Audi R8", "auto", (2013, 2020)),
+    "sunburst2": ("Hirochi Sunburst (Subaru Impreza WRX)", "Hirochi", "Subaru Impreza WRX", "auto", (2009, 2014)),
+    "bx": ("Ibishu BX-Series (Nissan 240SX S13)", "Ibishu", "Nissan 240SX", "auto", (1990, 1994)),
+    "covet": ("Ibishu Covet (Honda Civic EF)", "Ibishu", "Honda Civic (fourth generation)", "auto", (1986, 1992)),
+    "hopper": ("Ibishu Hopper (Jeep Wrangler YJ)", "Ibishu", "Jeep Wrangler (YJ)", "auto", (1987, 1995)),
+    "miramar": ("Ibishu Miramar (Datsun 510)", "Ibishu", "Datsun 510", "auto", (1963, 1968)),
+    "pessima": ("Ibishu Pessima Gen 1 (1988 Honda Accord)", "Ibishu", "Honda Accord (third generation)", "auto", (1988, 1991)),
+    "midsize": ("Ibishu Pessima Gen 2 (1996 Mazda 626)", "Ibishu", "Mazda Capella", "auto", (1996, 2000)),
+    "pigeon": ("Ibishu Pigeon (Reliant Robin)", "Ibishu", "Reliant Robin", "auto", (1980, 1989)),
+    "wigeon": ("Ibishu Wigeon (Bond Bug)", "Ibishu", "Bond Bug", "auto", (1980, 1989)),
+    "lansdale": ("Soliad Lansdale (Dodge Caravan)", "Soliad", "Dodge Caravan", "auto", (1996, 2007)),
+    "wendover": ("Soliad Wendover (Pontiac Grand Prix)", "Soliad", "Pontiac Grand Prix", "auto", (1987, 1991)),
+    "racetruck": ("SP Dunekicker (Baja Trophy Truck)", "SP", "Trophy truck", "auto", (2008, 2018)),
+    "rockbouncer": ("SP Rockbasher (Ultra4 Rock Bouncer)", "SP", "Rock crawling", "auto", (2008, 2018)),
+}
+
 BAD_IMG_WORDS = (
     "heightmap", "depth", "layermap", "holemap", "terrainpreset", "null_",
     "_n.", "_nm.", "_r.", "_ao.", "_b.", "_h.", "rough", "normal", "mask",
@@ -1051,6 +1094,36 @@ def pick_unique_car_photo(car: dict, wiki_cache: dict, commons_cache: dict, used
         return fallback_valid
     return None
 
+def extract_year_range(vinfo: dict) -> list[int] | None:
+    yrs = vinfo.get("Years")
+    if isinstance(yrs, dict):
+        lo = yrs.get("min")
+        hi = yrs.get("max")
+        if isinstance(lo, (int, float)) and isinstance(hi, (int, float)):
+            lo_i, hi_i = int(lo), int(hi)
+            if 1925 <= lo_i <= 2027 and 1925 <= hi_i <= 2027:
+                return [min(lo_i, hi_i), max(lo_i, hi_i)]
+    return None
+
+def collect_car_gallery_urls(car: dict, primary_url: str, commons_cache: dict, max_photos: int = 4) -> list[str]:
+    urls: list[str] = []
+    if primary_url:
+        urls.append(primary_url)
+    query = car["realCarQuery"]
+    # Use already-cached Commons candidates or fetch once per unique query for rich multi-photo TuCarro carousels
+    cands = fetch_commons_candidates(query, commons_cache, limit=12)
+    for allow_detail in (False, True):
+        for entry in cands:
+            if len(urls) >= max_photos:
+                return urls
+            if not is_valid_photo_entry(entry, allow_rear_or_detail=allow_detail, is_map=False):
+                continue
+            if entry["width"] < entry["height"]:
+                continue
+            if entry["url"] not in urls:
+                urls.append(entry["url"])
+    return urls
+
 def aspect_from_slug(s: str, is_map: bool = False) -> str:
     h = int(hashlib.md5(s.encode("utf-8")).hexdigest()[:4], 16) % 10
     if is_map:
@@ -1207,12 +1280,62 @@ def main():
                 "displayName": dname,
                 "brand": brand or dname.split(" ")[0],
                 "realCarQuery": wquery,
+                "yearRange": extract_year_range(vinfo),
                 "gamePreviewUrl": car_thumb_rel or None,
                 "gameThumbWidth": cw,
                 "gameThumbHeight": ch,
                 "category": "camion" if zl in TRUCK_ZIPS else "auto",
                 "aspectRatio": aspect_from_slug(slug, is_map=False),
             })
+
+    # Include official BeamNG.drive vanilla (base game) vehicles
+    for vkey, (dname, brand, wquery, category, default_years) in VANILLA_OFFICIAL_CARS.items():
+        slug = slugify(f"vanilla-{vkey}")
+        vzip = VANILLA_VEHICLES_DIR / f"{vkey}.zip"
+        car_thumb_rel = ""
+        cw, ch = (460, 259)
+        year_range = [default_years[0], default_years[1]]
+
+        if vzip.exists():
+            try:
+                with zipfile.ZipFile(vzip) as zf:
+                    names = zf.namelist()
+                    info_path = f"vehicles/{vkey}/info.json"
+                    if info_path in names:
+                        vi = load_lenient_json(zf.read(info_path))
+                        if isinstance(vi, dict):
+                            extracted = extract_year_range(vi)
+                            if extracted:
+                                year_range = extracted
+                    prev_entry = pick_car_preview(names, [vkey])
+                    if prev_entry:
+                        out_jpg = CARS_THUMB_DIR / f"{slug}.jpg"
+                        if out_jpg.exists():
+                            with Image.open(out_jpg) as existing_im:
+                                cw, ch = existing_im.size
+                            car_thumb_rel = f"/thumbnails/cars/{slug}.jpg"
+                        else:
+                            dims = save_resized_jpeg(zf.read(prev_entry), out_jpg, max_w=460, quality=72)
+                            if dims:
+                                cw, ch = dims
+                                car_thumb_rel = f"/thumbnails/cars/{slug}.jpg"
+            except Exception as e:
+                print(f"Vanilla zip inspect error [{vkey}]:", e)
+
+        raw_cars.append({
+            "id": slug,
+            "zipName": f"BeamNG Base ({vkey}.zip)",
+            "source": "vanilla",
+            "displayName": dname,
+            "brand": brand,
+            "realCarQuery": wquery,
+            "yearRange": year_range,
+            "gamePreviewUrl": car_thumb_rel or None,
+            "gameThumbWidth": cw,
+            "gameThumbHeight": ch,
+            "category": category,
+            "aspectRatio": aspect_from_slug(slug, is_map=False),
+        })
 
     # Batch fetch Wikipedia lead images for standard article queries
     wp_titles = sorted(
@@ -1291,7 +1414,9 @@ def main():
             img_url = c["gamePreviewUrl"] or ""
             aw, ah = c["gameThumbWidth"], c["gameThumbHeight"]
 
-        final_cars.append({
+        gallery_urls = collect_car_gallery_urls(c, img_url, commons_cache, max_photos=4)
+
+        car_record = {
             "id": c["id"],
             "zipName": c["zipName"],
             "source": c["source"],
@@ -1299,12 +1424,16 @@ def main():
             "brand": c["brand"],
             "realCarQuery": c["realCarQuery"],
             "realImageUrl": img_url,
+            "galleryUrls": gallery_urls,
             "gamePreviewUrl": c["gamePreviewUrl"],
             "category": c["category"],
             "aspectRatio": c["aspectRatio"],
             "aspectWidth": aw,
             "aspectHeight": ah,
-        })
+        }
+        if c.get("yearRange"):
+            car_record["yearRange"] = c["yearRange"]
+        final_cars.append(car_record)
 
     CACHE_FILE.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
     COMMONS_CACHE_FILE.write_text(json.dumps(commons_cache, indent=2, ensure_ascii=False), encoding="utf-8")
