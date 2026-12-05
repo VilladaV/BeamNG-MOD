@@ -242,7 +242,7 @@ REAL_MAP_COORDS: dict[str, tuple[float, float, str]] = {
     "grille-autobahn-loop-zip-b13e59": (51.16, 10.45, "Alemania"),
     "schneeweg-grille-zip-2d7064": (50.59, 12.64, "Alemania"),
     "sgh1-5-zip-212021": (51.47, 11.30, "Alemania"),
-    "three-passes-v093-small-modland-zip-439678": (46.57, 8.39, "Suiza"),
+    "three-passes-v094-small-modland-zip-bc5e06": (46.57, 8.39, "Suiza"),
     "mbwr-alps-zip-eb8c31": (46.80, 8.23, "Suiza"),
     "passostelvio-zip-ac852a": (46.53, 10.45, "Italia"),
     "fakotor-trojica-modland-zip-e1eb93": (42.41, 18.77, "Montenegro"),
@@ -263,6 +263,7 @@ REAL_MAP_COORDS: dict[str, tuple[float, float, str]] = {
 
     # Oceania (4 maps)
     "mount-glorious-zip-0f9c4a": (-27.33, 152.76, "Australia"),
+    "nebo-glorious-modland-zip-6b8d84": (-27.39, 152.78, "Australia"),
     "mount-coottha-zip-c37462": (-27.48, 152.96, "Australia"),
     "mountpanorama12htunim-zip-ea3cac": (-33.44, 149.55, "Australia"),
     "rydal-039-fix-zip-40a057": (-33.47, 150.04, "Australia"),
